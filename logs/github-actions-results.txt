@@ -1,0 +1,575 @@
+sqa	Set up job	﻿2026-12-02T02:58:37.2643843Z Current runner version: '2.338.2'
+sqa	Set up job	2026-12-02T02:58:37.2666999Z ##[group]Runner Image Provisioner
+sqa	Set up job	2026-12-02T02:58:37.2667813Z Hosted Compute Agent
+sqa	Set up job	2026-12-02T02:58:37.2668344Z Version: 20261111.635
+sqa	Set up job	2026-12-02T02:58:37.2668977Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+sqa	Set up job	2026-12-02T02:58:37.2669617Z Build Date: 2026-11-11T01:49:01Z
+sqa	Set up job	2026-12-02T02:58:37.2670243Z Worker ID: {5b5f7c5e-080f-459b-b932-0b4855486001}
+sqa	Set up job	2026-12-02T02:58:37.2670895Z Region: westus2
+sqa	Set up job	2026-12-02T02:58:37.2671375Z Cloud: Azure
+sqa	Set up job	2026-12-02T02:58:37.2671879Z ##[endgroup]
+sqa	Set up job	2026-12-02T02:58:37.2673048Z ##[group]Operating System
+sqa	Set up job	2026-12-02T02:58:37.2673561Z Ubuntu
+sqa	Set up job	2026-12-02T02:58:37.2674117Z 26.04.1
+sqa	Set up job	2026-12-02T02:58:37.2674575Z LTS
+sqa	Set up job	2026-12-02T02:58:37.2675100Z ##[endgroup]
+sqa	Set up job	2026-12-02T02:58:37.2675579Z ##[group]Runner Image
+sqa	Set up job	2026-12-02T02:58:37.2676312Z Image: ubuntu-26.04
+sqa	Set up job	2026-12-02T02:58:37.2676885Z Version: 20261122.9.1
+sqa	Set up job	2026-12-02T02:58:37.2677761Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+sqa	Set up job	2026-12-02T02:58:37.2679211Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+sqa	Set up job	2026-12-02T02:58:37.2679960Z ##[endgroup]
+sqa	Set up job	2026-12-02T02:58:37.2681297Z ##[group]GITHUB_TOKEN Permissions
+sqa	Set up job	2026-12-02T02:58:37.2683102Z Contents: read
+sqa	Set up job	2026-12-02T02:58:37.2683706Z Metadata: read
+sqa	Set up job	2026-12-02T02:58:37.2684189Z ##[endgroup]
+sqa	Set up job	2026-12-02T02:58:37.2686274Z Secret source: Actions
+sqa	Set up job	2026-12-02T02:58:37.2687121Z Cache mode: write
+sqa	Set up job	2026-12-02T02:58:37.2687743Z Prepare workflow directory
+sqa	Set up job	2026-12-02T02:58:37.2960750Z Prepare all required actions
+sqa	Set up job	2026-12-02T02:58:37.3018031Z Getting action download info
+sqa	Set up job	2026-12-02T02:58:37.7647856Z Download action repository 'actions/checkout@v6' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+sqa	Set up job	2026-12-02T02:58:37.9091677Z Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+sqa	Set up job	2026-12-02T02:58:38.0334498Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+sqa	Set up job	2026-12-02T02:58:38.4623544Z Complete job name: sqa
+sqa	Checkout repository	﻿2026-12-02T02:58:38.5363900Z ##[group]Run actions/checkout@v6
+sqa	Checkout repository	2026-12-02T02:58:38.5364757Z with:
+sqa	Checkout repository	2026-12-02T02:58:38.5365172Z   repository: hec0059/SOLO-FALL2026-SQA
+sqa	Checkout repository	2026-12-02T02:58:38.5369390Z   token: ***
+sqa	Checkout repository	2026-12-02T02:58:38.5369757Z   ssh-strict: true
+sqa	Checkout repository	2026-12-02T02:58:38.5370130Z   ssh-user: git
+sqa	Checkout repository	2026-12-02T02:58:38.5370509Z   persist-credentials: true
+sqa	Checkout repository	2026-12-02T02:58:38.5370939Z   clean: true
+sqa	Checkout repository	2026-12-02T02:58:38.5371321Z   sparse-checkout-cone-mode: true
+sqa	Checkout repository	2026-12-02T02:58:38.5371781Z   fetch-depth: 1
+sqa	Checkout repository	2026-12-02T02:58:38.5372147Z   fetch-tags: false
+sqa	Checkout repository	2026-12-02T02:58:38.5372553Z   show-progress: true
+sqa	Checkout repository	2026-12-02T02:58:38.5372950Z   lfs: false
+sqa	Checkout repository	2026-12-02T02:58:38.5373301Z   submodules: false
+sqa	Checkout repository	2026-12-02T02:58:38.5373686Z   set-safe-directory: true
+sqa	Checkout repository	2026-12-02T02:58:38.5374126Z   allow-unsafe-pr-checkout: false
+sqa	Checkout repository	2026-12-02T02:58:38.5374765Z ##[endgroup]
+sqa	Checkout repository	2026-12-02T02:58:39.1245347Z Syncing repository: hec0059/SOLO-FALL2026-SQA
+sqa	Checkout repository	2026-12-02T02:58:39.1247627Z ##[group]Getting Git version info
+sqa	Checkout repository	2026-12-02T02:58:39.1248892Z Working directory is '/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA'
+sqa	Checkout repository	2026-12-02T02:58:39.1980677Z [command]/usr/bin/git version
+sqa	Checkout repository	2026-12-02T02:58:39.2019954Z git version 2.56.1
+sqa	Checkout repository	2026-12-02T02:58:39.2039447Z ##[endgroup]
+sqa	Checkout repository	2026-12-02T02:58:39.2073099Z Temporarily overriding HOME='/home/runner/work/_temp/49b1e614-1e74-4548-b014-90452cfbd672' before making global git config changes
+sqa	Checkout repository	2026-12-02T02:58:39.2076644Z Adding repository directory to the temporary git global config as a safe directory
+sqa	Checkout repository	2026-12-02T02:58:39.2079936Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA
+sqa	Checkout repository	2026-12-02T02:58:39.2146636Z Deleting the contents of '/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA'
+sqa	Checkout repository	2026-12-02T02:58:39.2149863Z ##[group]Determining repository object format
+sqa	Checkout repository	2026-12-02T02:58:39.2152578Z ##[endgroup]
+sqa	Checkout repository	2026-12-02T02:58:39.2154397Z ##[group]Initializing the repository
+sqa	Checkout repository	2026-12-02T02:58:39.2157552Z [command]/usr/bin/git init /home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA
+sqa	Checkout repository	2026-12-02T02:58:39.2272833Z hint: Using 'master' as the name for the initial branch. This default branch name
+sqa	Checkout repository	2026-12-02T02:58:39.2276263Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+sqa	Checkout repository	2026-12-02T02:58:39.2279273Z hint: to use in all of your new repositories, which will suppress this warning,
+sqa	Checkout repository	2026-12-02T02:58:39.2281719Z hint: call:
+sqa	Checkout repository	2026-12-02T02:58:39.2283120Z hint:
+sqa	Checkout repository	2026-12-02T02:58:39.2284768Z hint: 	git config --global init.defaultBranch <name>
+sqa	Checkout repository	2026-12-02T02:58:39.2286865Z hint:
+sqa	Checkout repository	2026-12-02T02:58:39.2288728Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+sqa	Checkout repository	2026-12-02T02:58:39.2291612Z hint: 'development'. The just-created branch can be renamed via this command:
+sqa	Checkout repository	2026-12-02T02:58:39.2293938Z hint:
+sqa	Checkout repository	2026-12-02T02:58:39.2295282Z hint: 	git branch -m <name>
+sqa	Checkout repository	2026-12-02T02:58:39.2303473Z hint:
+sqa	Checkout repository	2026-12-02T02:58:39.2305137Z hint: Disable this message with "git config set advice.defaultBranchName false"
+sqa	Checkout repository	2026-12-02T02:58:39.2308465Z Initialized empty Git repository in /home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA/.git/
+sqa	Checkout repository	2026-12-02T02:58:39.2348962Z [command]/usr/bin/git remote add origin https://github.com/hec0059/SOLO-FALL2026-SQA
+sqa	Checkout repository	2026-12-02T02:58:39.2383469Z ##[endgroup]
+sqa	Checkout repository	2026-12-02T02:58:39.2386161Z ##[group]Disabling automatic garbage collection
+sqa	Checkout repository	2026-12-02T02:58:39.2388465Z [command]/usr/bin/git config --local gc.auto 0
+sqa	Checkout repository	2026-12-02T02:58:39.2428429Z ##[endgroup]
+sqa	Checkout repository	2026-12-02T02:58:39.2430388Z ##[group]Setting up auth
+sqa	Checkout repository	2026-12-02T02:58:39.2432193Z Removing SSH command configuration
+sqa	Checkout repository	2026-12-02T02:58:39.2437043Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sqa	Checkout repository	2026-12-02T02:58:39.2477550Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sqa	Checkout repository	2026-12-02T02:58:39.3926606Z Removing HTTP extra header
+sqa	Checkout repository	2026-12-02T02:58:39.3933135Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sqa	Checkout repository	2026-12-02T02:58:39.3964691Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sqa	Checkout repository	2026-12-02T02:58:39.4200956Z Removing includeIf entries pointing to credentials config files
+sqa	Checkout repository	2026-12-02T02:58:39.4206217Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sqa	Checkout repository	2026-12-02T02:58:39.4237478Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sqa	Checkout repository	2026-12-02T02:58:39.4486937Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+sqa	Checkout repository	2026-12-02T02:58:39.4523528Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA/.git.path /home/runner/work/_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Checkout repository	2026-12-02T02:58:39.4553946Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Checkout repository	2026-12-02T02:58:39.4603350Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Checkout repository	2026-12-02T02:58:39.4632279Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Checkout repository	2026-12-02T02:58:39.4661240Z ##[endgroup]
+sqa	Checkout repository	2026-12-02T02:58:39.4663130Z ##[group]Fetching the repository
+sqa	Checkout repository	2026-12-02T02:58:39.4669912Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +df8bf2cd5118fef003d0d6ea55b3e96a163437a5:refs/remotes/origin/main
+sqa	Checkout repository	2026-12-02T02:58:39.8337942Z From https://github.com/hec0059/SOLO-FALL2026-SQA
+sqa	Checkout repository	2026-12-02T02:58:39.8339532Z  * [new ref]         df8bf2cd5118fef003d0d6ea55b3e96a163437a5 -> origin/main
+sqa	Checkout repository	2026-12-02T02:58:39.8348277Z [command]/usr/bin/git branch --list --remote origin/main
+sqa	Checkout repository	2026-12-02T02:58:39.8371738Z   origin/main
+sqa	Checkout repository	2026-12-02T02:58:39.8379067Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+sqa	Checkout repository	2026-12-02T02:58:39.8399368Z df8bf2cd5118fef003d0d6ea55b3e96a163437a5
+sqa	Checkout repository	2026-12-02T02:58:39.8405215Z ##[endgroup]
+sqa	Checkout repository	2026-12-02T02:58:39.8407373Z ##[group]Determining the checkout info
+sqa	Checkout repository	2026-12-02T02:58:39.8409600Z ##[endgroup]
+sqa	Checkout repository	2026-12-02T02:58:39.8410762Z [command]/usr/bin/git sparse-checkout disable
+sqa	Checkout repository	2026-12-02T02:58:39.9383817Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+sqa	Checkout repository	2026-12-02T02:58:39.9415414Z ##[group]Checking out the ref
+sqa	Checkout repository	2026-12-02T02:58:39.9418357Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+sqa	Checkout repository	2026-12-02T02:58:39.9574808Z Switched to a new branch 'main'
+sqa	Checkout repository	2026-12-02T02:58:39.9580095Z branch 'main' set up to track 'origin/main'.
+sqa	Checkout repository	2026-12-02T02:58:39.9586749Z ##[endgroup]
+sqa	Checkout repository	2026-12-02T02:58:39.9629991Z [command]/usr/bin/git log -1 --format=%H
+sqa	Checkout repository	2026-12-02T02:58:39.9652670Z df8bf2cd5118fef003d0d6ea55b3e96a163437a5
+sqa	Set up Python 3.12	﻿2026-12-02T02:58:40.0043801Z ##[group]Run actions/setup-python@v6
+sqa	Set up Python 3.12	2026-12-02T02:58:40.0044840Z with:
+sqa	Set up Python 3.12	2026-12-02T02:58:40.0045544Z   python-version: 3.12
+sqa	Set up Python 3.12	2026-12-02T02:58:40.0046525Z   check-latest: false
+sqa	Set up Python 3.12	2026-12-02T02:58:40.0053942Z   token: ***
+sqa	Set up Python 3.12	2026-12-02T02:58:40.0054691Z   update-environment: true
+sqa	Set up Python 3.12	2026-12-02T02:58:40.0055551Z   allow-prereleases: false
+sqa	Set up Python 3.12	2026-12-02T02:58:40.0056503Z   freethreaded: false
+sqa	Set up Python 3.12	2026-12-02T02:58:40.0057263Z ##[endgroup]
+sqa	Set up Python 3.12	2026-12-02T02:58:40.2782520Z ##[group]Installed versions
+sqa	Set up Python 3.12	2026-12-02T02:58:40.2878731Z Successfully set up CPython (3.12.16)
+sqa	Set up Python 3.12	2026-12-02T02:58:40.2879610Z ##[endgroup]
+sqa	Install Python dependencies	﻿2026-12-02T02:58:40.3193610Z ##[group]Run python -m pip install --upgrade pip
+sqa	Install Python dependencies	2026-12-02T02:58:40.3194339Z [36;1mpython -m pip install --upgrade pip[0m
+sqa	Install Python dependencies	2026-12-02T02:58:40.3194889Z [36;1mpython -m pip install -r requirements-sqa.txt[0m
+sqa	Install Python dependencies	2026-12-02T02:58:40.3250245Z shell: /usr/bin/bash -e {0}
+sqa	Install Python dependencies	2026-12-02T02:58:40.3250801Z env:
+sqa	Install Python dependencies	2026-12-02T02:58:40.3251296Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Install Python dependencies	2026-12-02T02:58:40.3252108Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+sqa	Install Python dependencies	2026-12-02T02:58:40.3252854Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Install Python dependencies	2026-12-02T02:58:40.3253524Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Install Python dependencies	2026-12-02T02:58:40.3254066Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Install Python dependencies	2026-12-02T02:58:40.3254542Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+sqa	Install Python dependencies	2026-12-02T02:58:40.3254851Z ##[endgroup]
+sqa	Install Python dependencies	2026-12-02T02:58:41.8441951Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (26.3)
+sqa	Install Python dependencies	2026-12-02T02:58:42.5542134Z Collecting numpy==1.26.4 (from -r requirements-sqa.txt (line 1))
+sqa	Install Python dependencies	2026-12-02T02:58:42.5947387Z   Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:42.7312905Z Collecting pandas==2.2.3 (from -r requirements-sqa.txt (line 2))
+sqa	Install Python dependencies	2026-12-02T02:58:42.7387058Z   Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (89 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:42.8442786Z Collecting ruamel.yaml==0.17.40 (from -r requirements-sqa.txt (line 3))
+sqa	Install Python dependencies	2026-12-02T02:58:42.8517668Z   Downloading ruamel.yaml-0.17.40-py3-none-any.whl.metadata (19 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:42.9379530Z Collecting sarif-om==1.0.4 (from -r requirements-sqa.txt (line 4))
+sqa	Install Python dependencies	2026-12-02T02:58:42.9455465Z   Downloading sarif_om-1.0.4-py3-none-any.whl.metadata (3.2 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:42.9623233Z Collecting jschema-to-python==1.2.3 (from -r requirements-sqa.txt (line 5))
+sqa	Install Python dependencies	2026-12-02T02:58:42.9700633Z   Downloading jschema_to_python-1.2.3-py3-none-any.whl.metadata (3.1 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:42.9887856Z Collecting typer==0.15.4 (from -r requirements-sqa.txt (line 6))
+sqa	Install Python dependencies	2026-12-02T02:58:42.9974979Z   Downloading typer-0.15.4-py3-none-any.whl.metadata (15 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.0180669Z Collecting python-dateutil>=2.8.2 (from pandas==2.2.3->-r requirements-sqa.txt (line 2))
+sqa	Install Python dependencies	2026-12-02T02:58:43.0254094Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.0646338Z Collecting pytz>=2020.1 (from pandas==2.2.3->-r requirements-sqa.txt (line 2))
+sqa	Install Python dependencies	2026-12-02T02:58:43.0717398Z   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.0896703Z Collecting tzdata>=2022.7 (from pandas==2.2.3->-r requirements-sqa.txt (line 2))
+sqa	Install Python dependencies	2026-12-02T02:58:43.0970206Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.1304568Z Collecting ruamel.yaml.clib>=0.2.7 (from ruamel.yaml==0.17.40->-r requirements-sqa.txt (line 3))
+sqa	Install Python dependencies	2026-12-02T02:58:43.1413397Z   Downloading ruamel_yaml_clib-0.2.15-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.5 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.1630978Z Collecting attrs (from sarif-om==1.0.4->-r requirements-sqa.txt (line 4))
+sqa	Install Python dependencies	2026-12-02T02:58:43.1709075Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.2235718Z Collecting pbr (from sarif-om==1.0.4->-r requirements-sqa.txt (line 4))
+sqa	Install Python dependencies	2026-12-02T02:58:43.2307621Z   Downloading pbr-7.1.3-py2.py3-none-any.whl.metadata (4.1 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.2698871Z Collecting jsonpickle (from jschema-to-python==1.2.3->-r requirements-sqa.txt (line 5))
+sqa	Install Python dependencies	2026-12-02T02:58:43.2771117Z   Downloading jsonpickle-4.1.4-py3-none-any.whl.metadata (8.1 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.3035498Z Collecting click<8.2,>=8.0.0 (from typer==0.15.4->-r requirements-sqa.txt (line 6))
+sqa	Install Python dependencies	2026-12-02T02:58:43.3148450Z   Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.3440367Z Collecting typing-extensions>=3.7.4.3 (from typer==0.15.4->-r requirements-sqa.txt (line 6))
+sqa	Install Python dependencies	2026-12-02T02:58:43.3515976Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.3704034Z Collecting shellingham>=1.3.0 (from typer==0.15.4->-r requirements-sqa.txt (line 6))
+sqa	Install Python dependencies	2026-12-02T02:58:43.3788853Z   Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.4048704Z Collecting rich>=10.11.0 (from typer==0.15.4->-r requirements-sqa.txt (line 6))
+sqa	Install Python dependencies	2026-12-02T02:58:43.4121927Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.4292517Z Collecting markdown-it-py>=2.2.0 (from rich>=10.11.0->typer==0.15.4->-r requirements-sqa.txt (line 6))
+sqa	Install Python dependencies	2026-12-02T02:58:43.4376226Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.4633118Z Collecting pygments<3.0.0,>=2.13.0 (from rich>=10.11.0->typer==0.15.4->-r requirements-sqa.txt (line 6))
+sqa	Install Python dependencies	2026-12-02T02:58:43.4717642Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.4850940Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=10.11.0->typer==0.15.4->-r requirements-sqa.txt (line 6))
+sqa	Install Python dependencies	2026-12-02T02:58:43.4926253Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.5651149Z Collecting setuptools (from pbr->sarif-om==1.0.4->-r requirements-sqa.txt (line 4))
+sqa	Install Python dependencies	2026-12-02T02:58:43.5724088Z   Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.5871830Z Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.0 MB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.8679234Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.0/18.0 MB 65.2 MB/s  0:00:00
+sqa	Install Python dependencies	2026-12-02T02:58:43.8761547Z Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.7 MB)
+sqa	Install Python dependencies	2026-12-02T02:58:43.9672821Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.7/12.7 MB 140.7 MB/s  0:00:00
+sqa	Install Python dependencies	2026-12-02T02:58:43.9747294Z Downloading ruamel.yaml-0.17.40-py3-none-any.whl (113 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.0198119Z Downloading sarif_om-1.0.4-py3-none-any.whl (30 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.0313746Z Downloading jschema_to_python-1.2.3-py3-none-any.whl (10 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.0666567Z Downloading typer-0.15.4-py3-none-any.whl (45 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.0793761Z Downloading click-8.1.8-py3-none-any.whl (98 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.0900504Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.1554843Z Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.1654852Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.1781928Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.1854346Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 213.0 MB/s  0:00:00
+sqa	Install Python dependencies	2026-12-02T02:58:44.1946453Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.2034309Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.2213115Z Downloading ruamel_yaml_clib-0.2.15-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (788 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.2598078Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 788.2/788.2 kB 14.4 MB/s  0:00:00
+sqa	Install Python dependencies	2026-12-02T02:58:44.2671674Z Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.2761618Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.2923333Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.3019258Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.3146879Z Downloading jsonpickle-4.1.4-py3-none-any.whl (47 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.3233797Z Downloading pbr-7.1.3-py2.py3-none-any.whl (136 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.3398725Z Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+sqa	Install Python dependencies	2026-12-02T02:58:44.3494126Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 112.1 MB/s  0:00:00
+sqa	Install Python dependencies	2026-12-02T02:58:44.5359757Z Installing collected packages: pytz, tzdata, typing-extensions, shellingham, setuptools, ruamel.yaml.clib, pygments, numpy, mdurl, jsonpickle, click, attrs, ruamel.yaml, python-dateutil, pbr, markdown-it-py, sarif-om, rich, pandas, jschema-to-python, typer
+sqa	Install Python dependencies	2026-12-02T02:58:52.4219830Z 
+sqa	Install Python dependencies	2026-12-02T02:58:52.4238352Z Successfully installed attrs-26.1.0 click-8.1.8 jschema-to-python-1.2.3 jsonpickle-4.1.4 markdown-it-py-4.3.0 mdurl-0.1.2 numpy-1.26.4 pandas-2.2.3 pbr-7.1.3 pygments-2.21.0 python-dateutil-4.0.0 pytz-2026.6 rich-15.0.0 ruamel.yaml-0.17.40 ruamel.yaml.clib-0.2.15 sarif-om-1.0.4 setuptools-84.2.1 shellingham-1.5.4 typer-0.15.4 typing-extensions-4.16.0 tzdata-2026.6
+sqa	Install yq	﻿2026-12-02T02:58:52.5067039Z ##[group]Run curl -fsSL https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64 -o /tmp/yq
+sqa	Install yq	2026-12-02T02:58:52.5067683Z [36;1mcurl -fsSL https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64 -o /tmp/yq[0m
+sqa	Install yq	2026-12-02T02:58:52.5068112Z [36;1msudo install -m 755 /tmp/yq /usr/local/bin/yq[0m
+sqa	Install yq	2026-12-02T02:58:52.5068371Z [36;1myq --version[0m
+sqa	Install yq	2026-12-02T02:58:52.5098424Z shell: /usr/bin/bash -e {0}
+sqa	Install yq	2026-12-02T02:58:52.5098640Z env:
+sqa	Install yq	2026-12-02T02:58:52.5098883Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Install yq	2026-12-02T02:58:52.5099256Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+sqa	Install yq	2026-12-02T02:58:52.5099594Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Install yq	2026-12-02T02:58:52.5099902Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Install yq	2026-12-02T02:58:52.5100195Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Install yq	2026-12-02T02:58:52.5100496Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+sqa	Install yq	2026-12-02T02:58:52.5100810Z ##[endgroup]
+sqa	Install yq	2026-12-02T02:58:52.6823899Z yq (https://github.com/mikefarah/yq/) version v4.54.3
+sqa	Verify Python modules	﻿2026-12-02T02:58:52.6859161Z ##[group]Run mkdir -p logs
+sqa	Verify Python modules	2026-12-02T02:58:52.6859439Z [36;1mmkdir -p logs[0m
+sqa	Verify Python modules	2026-12-02T02:58:52.6859788Z [36;1mpython -m py_compile parser.py scanner.py graphtaint.py main.py fuzz.py forensics.py[0m
+sqa	Verify Python modules	2026-12-02T02:58:52.6860222Z [36;1mpython -c "import parser, scanner, graphtaint, main"[0m
+sqa	Verify Python modules	2026-12-02T02:58:52.6890902Z shell: /usr/bin/bash -e {0}
+sqa	Verify Python modules	2026-12-02T02:58:52.6891133Z env:
+sqa	Verify Python modules	2026-12-02T02:58:52.6891550Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Verify Python modules	2026-12-02T02:58:52.6891910Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+sqa	Verify Python modules	2026-12-02T02:58:52.6892256Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Verify Python modules	2026-12-02T02:58:52.6892570Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Verify Python modules	2026-12-02T02:58:52.6892873Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Verify Python modules	2026-12-02T02:58:52.6893183Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+sqa	Verify Python modules	2026-12-02T02:58:52.6893455Z ##[endgroup]
+sqa	Verify Python modules	2026-12-02T02:58:52.7320700Z parser.py:240: SyntaxWarning: invalid escape sequence '\s'
+sqa	Verify Python modules	2026-12-02T02:58:52.7321562Z   regex_key_dot = re.compile("([^\s\.]+[.][\S]+)")
+sqa	Verify Python modules	2026-12-02T02:58:52.7322041Z parser.py:244: SyntaxWarning: invalid escape sequence '\['
+sqa	Verify Python modules	2026-12-02T02:58:52.7322562Z   regex_remove_initial_index = re.compile("^/?(\[)([0-9])+(\])")
+sqa	Verify Python modules	2026-12-02T02:58:52.7326823Z parser.py:303: SyntaxWarning: invalid escape sequence '\['
+sqa	Verify Python modules	2026-12-02T02:58:52.7327412Z   regex_remove_initial_index = re.compile("^/?(\[)([0-9])+(\])")
+sqa	Run regression tests	﻿2026-12-02T02:58:53.2644850Z ##[group]Run set -o pipefail
+sqa	Run regression tests	2026-12-02T02:58:53.2645170Z [36;1mset -o pipefail[0m
+sqa	Run regression tests	2026-12-02T02:58:53.2645476Z [36;1mxargs python -m unittest -v < ci-tests.txt 2>&1 | tee logs/ci-tests.txt[0m
+sqa	Run regression tests	2026-12-02T02:58:53.2675709Z shell: /usr/bin/bash -e {0}
+sqa	Run regression tests	2026-12-02T02:58:53.2676159Z env:
+sqa	Run regression tests	2026-12-02T02:58:53.2676395Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Run regression tests	2026-12-02T02:58:53.2676748Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+sqa	Run regression tests	2026-12-02T02:58:53.2677097Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Run regression tests	2026-12-02T02:58:53.2677436Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Run regression tests	2026-12-02T02:58:53.2677745Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Run regression tests	2026-12-02T02:58:53.2678048Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+sqa	Run regression tests	2026-12-02T02:58:53.2678319Z ##[endgroup]
+sqa	Run regression tests	2026-12-02T02:58:53.8430106Z testMultidoc2SingleDic (TEST_PARSING.TestParseMultidocs.testMultidoc2SingleDic) ... ok
+sqa	Run regression tests	2026-12-02T02:58:53.8611377Z testMultidocV1 (TEST_PARSING.TestParseMultidocs.testMultidocV1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:53.8847309Z testMultidocV2 (TEST_PARSING.TestParseMultidocs.testMultidocV2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:53.8984007Z testK8SYAMLValidity1 (TEST_PARSING.TestParsing.testK8SYAMLValidity1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:53.9144175Z testK8SYAMLValidity2 (TEST_PARSING.TestParsing.testK8SYAMLValidity2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.0980697Z testK8SYAMLValidity3 (TEST_PARSING.TestParsing.testK8SYAMLValidity3) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.1055179Z testK8SYAMLValidity4 (TEST_PARSING.TestParsing.testK8SYAMLValidity4) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.1528078Z testK8SYAMLValidity5 (TEST_PARSING.TestParsing.testK8SYAMLValidity5) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.1662324Z testK8SYAMLValidity6 (TEST_PARSING.TestParsing.testK8SYAMLValidity6) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.2956350Z testK8SYAMLValidity7 (TEST_PARSING.TestParsing.testK8SYAMLValidity7) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.2996470Z testK8SYAMLValidity8 (TEST_PARSING.TestParsing.testK8SYAMLValidity8) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.3346812Z testK8SYAMLValidity9 (TEST_PARSING.TestParsing.testK8SYAMLValidity9) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.3790910Z testKeyCount (TEST_PARSING.TestParsing.testKeyCount) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.4233205Z testKeyExtraction (TEST_PARSING.TestParsing.testKeyExtraction) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.4667489Z testKeyPath1 (TEST_PARSING.TestParsing.testKeyPath1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.5107403Z testKeyPath2 (TEST_PARSING.TestParsing.testKeyPath2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.5545154Z testKeyPathLength (TEST_PARSING.TestParsing.testKeyPathLength) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.5987974Z testValueCount (TEST_PARSING.TestParsing.testValueCount) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.6427912Z testValueFromKey1 (TEST_PARSING.TestParsing.testValueFromKey1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.7015761Z testValueFromKey2 (TEST_PARSING.TestParsing.testValueFromKey2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.7459221Z testValueFromKey3 (TEST_PARSING.TestParsing.testValueFromKey3) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.7905662Z testValueFromKey4 (TEST_PARSING.TestParsing.testValueFromKey4) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.8352938Z testValueFromKey5 (TEST_PARSING.TestParsing.testValueFromKey5) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.8430196Z testMissing1 (TEST_SCANNING.TestDefaultNamespace.testMissing1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.8500137Z testMissing2 (TEST_SCANNING.TestDefaultNamespace.testMissing2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.8692210Z testNamespaceAbsence1 (TEST_SCANNING.TestDefaultNamespace.testNamespaceAbsence1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.8774323Z testNamespaceAbsence2 (TEST_SCANNING.TestDefaultNamespace.testNamespaceAbsence2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.8858895Z testNamespaceAbsence3 (TEST_SCANNING.TestDefaultNamespace.testNamespaceAbsence3) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.9174004Z testPresent1 (TEST_SCANNING.TestDefaultNamespace.testPresent1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.9482082Z testPresent2 (TEST_SCANNING.TestDefaultNamespace.testPresent2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.9625785Z testPresent3 (TEST_SCANNING.TestDefaultNamespace.testPresent3) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.9774777Z testPresent4 (TEST_SCANNING.TestDefaultNamespace.testPresent4) ... ok
+sqa	Run regression tests	2026-12-02T02:58:54.9956828Z testPresent5 (TEST_SCANNING.TestDefaultNamespace.testPresent5) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.0059090Z testPresent6 (TEST_SCANNING.TestDefaultNamespace.testPresent6) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.0203743Z testAllowPrivilegeAbsence (TEST_SCANNING.TestHostIssues.testAllowPrivilegeAbsence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.0308982Z testAllowPrivilegePresence (TEST_SCANNING.TestHostIssues.testAllowPrivilegePresence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.0539552Z testAnotherDockerSock (TEST_SCANNING.TestHostIssues.testAnotherDockerSock) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.0682807Z testCAPSYSAbsence (TEST_SCANNING.TestHostIssues.testCAPSYSAbsence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.1424250Z testCAPSYSMODULE (TEST_SCANNING.TestHostIssues.testCAPSYSMODULE) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.1990619Z testCAPSYSPresence (TEST_SCANNING.TestHostIssues.testCAPSYSPresence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.2133406Z testDockerSockAbsence (TEST_SCANNING.TestHostIssues.testDockerSockAbsence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.2532499Z testDockerSockPresence (TEST_SCANNING.TestHostIssues.testDockerSockPresence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.2674021Z testHostAliasAbsence (TEST_SCANNING.TestHostIssues.testHostAliasAbsence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.3241238Z testHostAliasPresence (TEST_SCANNING.TestHostIssues.testHostAliasPresence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.3386197Z testHostNetworkAbsence (TEST_SCANNING.TestHostIssues.testHostNetworkAbsence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.3738207Z testHostNetworkPresenceV1 (TEST_SCANNING.TestHostIssues.testHostNetworkPresenceV1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.4657989Z testHostNetworkPresenceV2 (TEST_SCANNING.TestHostIssues.testHostNetworkPresenceV2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.4801733Z testHostPIDAbsence (TEST_SCANNING.TestHostIssues.testHostPIDAbsence) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.4900596Z testHostPIDPresenceV1 (TEST_SCANNING.TestHostIssues.testHostPIDPresenceV1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.5257231Z testHostPIDPresenceV2 (TEST_SCANNING.TestHostIssues.testHostPIDPresenceV2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.5399579Z testAbsent1 (TEST_SCANNING.TestMissingNetPolicy.testAbsent1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.5669413Z testAbsent1 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.5919283Z testAbsent2 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.6120611Z testAbsent3 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent3) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.6206889Z testAbsent4 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent4) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.6293373Z testAbsent5 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent5) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.6323029Z testAbsent6 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent6) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.6426600Z testAbsent7 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent7) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.6530939Z testAbsent8 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent8) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.6969623Z testPresent1 (TEST_SCANNING.TestMissingRollingUpdate.testPresent1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.7406939Z testPresent2 (TEST_SCANNING.TestMissingRollingUpdate.testPresent2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.7827639Z testPresent3 (TEST_SCANNING.TestMissingRollingUpdate.testPresent3) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.7959199Z testPresent4 (TEST_SCANNING.TestMissingRollingUpdate.testPresent4) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.8102042Z testPresent5 (TEST_SCANNING.TestMissingRollingUpdate.testPresent5) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.8235684Z testPresent6 (TEST_SCANNING.TestMissingRollingUpdate.testPresent6) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.8386077Z testPresent7 (TEST_SCANNING.TestMissingRollingUpdate.testPresent7) ... ok
+sqa	Run regression tests	2026-12-02T02:58:55.8533077Z testPresent8 (TEST_SCANNING.TestMissingRollingUpdate.testPresent8) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.0174220Z testPresent9 (TEST_SCANNING.TestMissingRollingUpdate.testPresent9) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.0506684Z testAbsence1 (TEST_SCANNING.TestMissingSecuContext.testAbsence1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.0717109Z testAbsence2 (TEST_SCANNING.TestMissingSecuContext.testAbsence2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.1013413Z testMissing1 (TEST_SCANNING.TestMissingSecuContext.testMissing1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.1134101Z testMissing2 (TEST_SCANNING.TestMissingSecuContext.testMissing2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.1610337Z testMissingSecuForMultiDoc (TEST_SCANNING.TestMissingSecuContext.testMissingSecuForMultiDoc) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.1682766Z testPresent3 (TEST_SCANNING.TestMissingSecuContext.testPresent3) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.1980722Z testPresent4 (TEST_SCANNING.TestMissingSecuContext.testPresent4) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.2117776Z testAbsent10 (TEST_SCANNING.TestResourceLimits.testAbsent10) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.2300940Z testAbsent11 (TEST_SCANNING.TestResourceLimits.testAbsent11) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.2443123Z testAbsent12 (TEST_SCANNING.TestResourceLimits.testAbsent12) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.2736864Z testAbsent13 (TEST_SCANNING.TestResourceLimits.testAbsent13) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.2870056Z testAbsent4 (TEST_SCANNING.TestResourceLimits.testAbsent4) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.3005371Z testAbsent5 (TEST_SCANNING.TestResourceLimits.testAbsent5) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.3262250Z testAbsent6 (TEST_SCANNING.TestResourceLimits.testAbsent6) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.3496890Z testAbsent7 (TEST_SCANNING.TestResourceLimits.testAbsent7) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.3726553Z testAbsent8 (TEST_SCANNING.TestResourceLimits.testAbsent8) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.3922062Z testAbsent9 (TEST_SCANNING.TestResourceLimits.testAbsent9) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.4032354Z testPresent1 (TEST_SCANNING.TestResourceLimits.testPresent1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.4156117Z testSecret1 (TEST_SCANNING.TestScanning.testSecret1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.5003056Z testSecret10 (TEST_SCANNING.TestScanning.testSecret10) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.5121793Z testSecret11 (TEST_SCANNING.TestScanning.testSecret11) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.5181981Z testSecret12 (TEST_SCANNING.TestScanning.testSecret12) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.5820098Z testSecret2 (TEST_SCANNING.TestScanning.testSecret2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.5940775Z testSecret3 (TEST_SCANNING.TestScanning.testSecret3) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.5994765Z testSecret4 (TEST_SCANNING.TestScanning.testSecret4) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.6202456Z testSecret5 (TEST_SCANNING.TestScanning.testSecret5) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.7054430Z testSecret6 (TEST_SCANNING.TestScanning.testSecret6) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.7177533Z testSecret7 (TEST_SCANNING.TestScanning.testSecret7) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.7480994Z testSecret8 (TEST_SCANNING.TestScanning.testSecret8) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.7783285Z testSecret9 (TEST_SCANNING.TestScanning.testSecret9) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.7858243Z testNeutralSecComp1 (TEST_SCANNING.TestSecCompIssues.testNeutralSecComp1) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.8232313Z testNeutralSecComp2 (TEST_SCANNING.TestSecCompIssues.testNeutralSecComp2) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.8535582Z testNeutralSecComp3 (TEST_SCANNING.TestSecCompIssues.testNeutralSecComp3) ... ok
+sqa	Run regression tests	2026-12-02T02:58:56.8536794Z 
+sqa	Run regression tests	2026-12-02T02:58:56.8537006Z ----------------------------------------------------------------------
+sqa	Run regression tests	2026-12-02T02:58:56.8537482Z Ran 101 tests in 3.037s
+sqa	Run regression tests	2026-12-02T02:58:56.8537667Z 
+sqa	Run regression tests	2026-12-02T02:58:56.8537745Z OK
+sqa	Run regression tests	2026-12-02T02:58:56.8537993Z This is the mapping for the Key namespace ---> .metadata.namespace
+sqa	Run regression tests	2026-12-02T02:58:56.8538350Z This is the mapping for the Key namespace ---> .metadata.namespace
+sqa	Run regression tests	2026-12-02T02:58:56.8538694Z This is the mapping for the Key namespace ---> .metadata.namespace
+sqa	Run regression tests	2026-12-02T02:58:56.8539032Z This is the mapping for the Key namespace ---> .metadata.namespace
+sqa	Run regression tests	2026-12-02T02:58:56.8539348Z This is the mapping for the Key namespace ---> .metadata.namespace
+sqa	Run regression tests	2026-12-02T02:58:56.8539659Z This is the mapping for the Key namespace ---> .metadata.namespace
+sqa	Run regression tests	2026-12-02T02:58:56.8539976Z This is the mapping for the Key namespace ---> .metadata.namespace
+sqa	Run regression tests	2026-12-02T02:58:56.8540293Z This is the mapping for the Key namespace ---> .metadata.namespace
+sqa	Run regression tests	2026-12-02T02:58:56.8540780Z This is the mapping for the Key allowPrivilegeEscalation ---> .spec.containers[0].securityContext.allowPrivilegeEscalation
+sqa	Run regression tests	2026-12-02T02:58:56.8541515Z This is the mapping for the Key mountPath ---> .spec.template.spec.containers[0].volumeMounts[1].mountPath
+sqa	Run regression tests	2026-12-02T02:58:56.8542070Z This is the mapping for the Key add ---> .spec.template.spec.containers[0].securityContext.capabilities.add
+sqa	Run regression tests	2026-12-02T02:58:56.8542593Z This is the mapping for the Key add ---> .spec.template.spec.containers[0].securityContext.capabilities.add
+sqa	Run regression tests	2026-12-02T02:58:56.8543089Z This is the mapping for the Key mountPath ---> .spec.template.spec.containers[0].volumeMounts[4].mountPath
+sqa	Run regression tests	2026-12-02T02:58:56.8543543Z This is the mapping for the Key hostAliases ---> .spec.template.spec.hostAliases
+sqa	Run regression tests	2026-12-02T02:58:56.8543940Z This is the mapping for the Key hostNetwork ---> .spec.template.spec.hostNetwork
+sqa	Run regression tests	2026-12-02T02:58:56.8544328Z This is the mapping for the Key hostNetwork ---> .spec.template.spec.hostNetwork
+sqa	Run regression tests	2026-12-02T02:58:56.8544682Z This is the mapping for the Key hostPID ---> .spec.hostPID
+sqa	Run regression tests	2026-12-02T02:58:56.8545016Z This is the mapping for the Key hostPID ---> .spec.template.spec.hostPID
+sqa	Run regression tests	2026-12-02T02:58:56.8545364Z This is the mapping for the Key spec ---> .spec.template.spec
+sqa	Run regression tests	2026-12-02T02:58:56.8545670Z This is the mapping for the Key spec ---> .spec.template.spec
+sqa	Run regression tests	2026-12-02T02:58:56.8546183Z This is the mapping for the Key spec ---> .spec.template.spec
+sqa	Run regression tests	2026-12-02T02:58:56.8546601Z This is the mapping for the Key spec ---> .spec.template.spec
+sqa	Run regression tests	2026-12-02T02:58:56.8547016Z This is the mapping for the Key spec ---> .spec.template.spec
+sqa	Run regression tests	2026-12-02T02:58:56.8547437Z This is the mapping for the Key spec ---> .spec.template.spec
+sqa	Run regression tests	2026-12-02T02:58:56.8547845Z This is the mapping for the Key spec ---> .spec.template.spec
+sqa	Run regression tests	2026-12-02T02:58:56.8548245Z This is the mapping for the Key spec ---> .spec.template.spec
+sqa	Run regression tests	2026-12-02T02:58:56.8548674Z This is the mapping for the Key spec ---> .spec.template.spec
+sqa	Run regression tests	2026-12-02T02:58:56.8549057Z This is the mapping for the Key spec ---> .spec
+sqa	Run automated fuzzing	﻿2026-12-02T02:58:56.9166227Z ##[group]Run set -o pipefail
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9166547Z [36;1mset -o pipefail[0m
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9166821Z [36;1mpython -u fuzz.py 2>&1 | tee logs/ci-fuzz-results.txt[0m
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9167160Z [36;1mgrep -Fx 'Methods fuzzed: 10' logs/ci-fuzz-results.txt[0m
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9167499Z [36;1mgrep -Fx 'Total inputs tested: 1079' logs/ci-fuzz-results.txt[0m
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9167841Z [36;1mgrep -Fx 'Total exceptions: 102' logs/ci-fuzz-results.txt[0m
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9168173Z [36;1mgrep -Fx 'Fuzz testing completed.' logs/ci-fuzz-results.txt[0m
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9198604Z shell: /usr/bin/bash -e {0}
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9198830Z env:
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9199061Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9199408Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9199760Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9200248Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9200595Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9200895Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+sqa	Run automated fuzzing	2026-12-02T02:58:56.9201159Z ##[endgroup]
+sqa	Run automated fuzzing	2026-12-02T02:58:57.2778675Z SLI-KUBE AUTOMATED FUZZ TESTING
+sqa	Run automated fuzzing	2026-12-02T02:58:57.2779140Z Random seed: 5710
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3063695Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3064227Z METHOD: scanner.isValidUserName
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3064611Z Inputs tested: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3064892Z Completed without exceptions: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3065184Z Exceptions: 0
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3088948Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3089325Z METHOD: scanner.isValidPasswordName
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3089717Z Inputs tested: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3090031Z Completed without exceptions: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3090394Z Exceptions: 0
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3116338Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3116674Z METHOD: scanner.isValidKey
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3117017Z Inputs tested: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3117351Z Completed without exceptions: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3117718Z Exceptions: 0
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3139868Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3140064Z METHOD: scanner.checkIfValidSecret
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3140369Z Inputs tested: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3140578Z Completed without exceptions: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3140800Z Exceptions: 0
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3164480Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3164668Z METHOD: scanner.checkIfValidKeyValue
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3164954Z Inputs tested: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3165147Z Completed without exceptions: 113
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3165355Z Exceptions: 0
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3317674Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3318017Z METHOD: scanner.scanUserName
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3318267Z Inputs tested: 103
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3318481Z Completed without exceptions: 103
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3318708Z Exceptions: 0
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3461986Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3462268Z METHOD: scanner.scanPasswords
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3462625Z Inputs tested: 103
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3462845Z Completed without exceptions: 103
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3463106Z Exceptions: 0
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3623601Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3623819Z METHOD: scanner.scanKeys
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3624063Z Inputs tested: 103
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3624254Z Completed without exceptions: 103
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3624459Z Exceptions: 0
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3648500Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3648661Z METHOD: parser.getSingleDict4MultiDocs
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3648990Z Inputs tested: 105
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3649267Z Completed without exceptions: 103
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3649561Z Exceptions: 2
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3649848Z   IndexError: list index out of range
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3650081Z   Occurrences: 1
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3650266Z   Reproducing input: ([[]],)
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3650537Z   TypeError: unsupported operand type(s) for +: 'int' and 'str'
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3650822Z   Occurrences: 1
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3651022Z   Reproducing input: ([{1: 'a'}, {1: 'b'}],)
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3687883Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3688007Z METHOD: scanner.runScanner
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3688311Z Inputs tested: 100
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3688828Z Completed without exceptions: 0
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3689034Z Exceptions: 100
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3689371Z   UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3689755Z   Occurrences: 100
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3689963Z   Reproducing input: ('/tmp/tmp1fhtc0g1/case_0',)
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3726809Z 
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3727062Z ========== FUZZING SUMMARY ==========
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3727322Z Methods fuzzed: 10
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3727506Z Total inputs tested: 1079
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3727713Z Completed without exceptions: 977
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3727934Z Total exceptions: 102
+sqa	Run automated fuzzing	2026-12-02T02:58:57.3728127Z Fuzz testing completed.
+sqa	Run automated fuzzing	2026-12-02T02:58:57.4311591Z Methods fuzzed: 10
+sqa	Run automated fuzzing	2026-12-02T02:58:57.4322191Z Total inputs tested: 1079
+sqa	Run automated fuzzing	2026-12-02T02:58:57.4333152Z Total exceptions: 102
+sqa	Run automated fuzzing	2026-12-02T02:58:57.4344296Z Fuzz testing completed.
+sqa	Verify forensic logging	﻿2026-12-02T02:58:57.4375344Z ##[group]Run grep -oE 'method=[A-Za-z0-9_]+' logs/forensics-results.txt | sort -u
+sqa	Verify forensic logging	2026-12-02T02:58:57.4376203Z [36;1mgrep -oE 'method=[A-Za-z0-9_]+' logs/forensics-results.txt | sort -u[0m
+sqa	Verify forensic logging	2026-12-02T02:58:57.4376618Z [36;1mcount=$(grep -oE 'method=[A-Za-z0-9_]+' logs/forensics-results.txt | sort -u | wc -l)[0m
+sqa	Verify forensic logging	2026-12-02T02:58:57.4376959Z [36;1mtest "$count" -eq 10[0m
+sqa	Verify forensic logging	2026-12-02T02:58:57.4377235Z [36;1mgrep -q 'status=SUCCESS' logs/forensics-results.txt[0m
+sqa	Verify forensic logging	2026-12-02T02:58:57.4377545Z [36;1mgrep -q 'status=FAILURE' logs/forensics-results.txt[0m
+sqa	Verify forensic logging	2026-12-02T02:58:57.4377854Z [36;1mecho "All 10 methods generated forensic logs."[0m
+sqa	Verify forensic logging	2026-12-02T02:58:57.4408287Z shell: /usr/bin/bash -e {0}
+sqa	Verify forensic logging	2026-12-02T02:58:57.4408505Z env:
+sqa	Verify forensic logging	2026-12-02T02:58:57.4408737Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Verify forensic logging	2026-12-02T02:58:57.4409098Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+sqa	Verify forensic logging	2026-12-02T02:58:57.4409440Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Verify forensic logging	2026-12-02T02:58:57.4409791Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Verify forensic logging	2026-12-02T02:58:57.4410089Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Verify forensic logging	2026-12-02T02:58:57.4410473Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+sqa	Verify forensic logging	2026-12-02T02:58:57.4410762Z ##[endgroup]
+sqa	Verify forensic logging	2026-12-02T02:58:57.4616648Z method=checkIfValidKeyValue
+sqa	Verify forensic logging	2026-12-02T02:58:57.4617152Z method=checkIfValidSecret
+sqa	Verify forensic logging	2026-12-02T02:58:57.4617545Z method=getSingleDict4MultiDocs
+sqa	Verify forensic logging	2026-12-02T02:58:57.4617943Z method=isValidKey
+sqa	Verify forensic logging	2026-12-02T02:58:57.4618275Z method=isValidPasswordName
+sqa	Verify forensic logging	2026-12-02T02:58:57.4618642Z method=isValidUserName
+sqa	Verify forensic logging	2026-12-02T02:58:57.4618967Z method=runScanner
+sqa	Verify forensic logging	2026-12-02T02:58:57.4619294Z method=scanKeys
+sqa	Verify forensic logging	2026-12-02T02:58:57.4619605Z method=scanPasswords
+sqa	Verify forensic logging	2026-12-02T02:58:57.4619898Z method=scanUserName
+sqa	Verify forensic logging	2026-12-02T02:58:57.4840632Z All 10 methods generated forensic logs.
+sqa	Upload SQA execution logs	﻿2026-12-02T02:58:57.4897925Z ##[group]Run actions/upload-artifact@v4
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4898197Z with:
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4898413Z   name: sqa-execution-logs
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4898627Z   path: logs/*.txt
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4898820Z   if-no-files-found: warn
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4899024Z   compression-level: 6
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4899220Z   overwrite: false
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4899407Z   include-hidden-files: false
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4899608Z env:
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4899823Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4900175Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4900523Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4900841Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4901149Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4901465Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.4901736Z ##[endgroup]
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.6279516Z (node:2465) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.6280502Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.6376612Z With the provided path, there will be 7 files uploaded
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.6377162Z Artifact name is valid!
+sqa	Upload SQA execution logs	2026-12-02T02:58:57.6377376Z Root directory input is valid!
+sqa	Upload SQA execution logs	2026-12-02T02:58:58.0801647Z Beginning upload of artifact content to blob storage
+sqa	Upload SQA execution logs	2026-12-02T02:58:58.1179943Z (node:2465) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+sqa	Upload SQA execution logs	2026-12-02T02:58:58.4896248Z Uploaded bytes 34390
+sqa	Upload SQA execution logs	2026-12-02T02:58:58.5686024Z Finished uploading artifact content to blob storage!
+sqa	Upload SQA execution logs	2026-12-02T02:58:58.5686839Z SHA256 digest of uploaded artifact zip is ffa5483890b2bf3f45d205229321dc1216602981c25b4989387725dcf8a27cc1
+sqa	Upload SQA execution logs	2026-12-02T02:58:58.5688257Z Finalizing artifact upload
+sqa	Upload SQA execution logs	2026-12-02T02:58:58.9609719Z Artifact sqa-execution-logs.zip successfully finalized. Artifact ID 15564583515
+sqa	Upload SQA execution logs	2026-12-02T02:58:58.9610631Z Artifact sqa-execution-logs has been successfully uploaded! Final size is 34390 bytes. Artifact ID is 15564583515
+sqa	Upload SQA execution logs	2026-12-02T02:58:58.9616085Z Artifact download URL: https://github.com/hec0059/SOLO-FALL2026-SQA/actions/runs/46799086472/artifacts/15564583515
+sqa	Post Set up Python 3.12	﻿2026-12-02T02:58:58.9785092Z Post job cleanup.
+sqa	Post Checkout repository	﻿2026-12-02T02:58:59.0948823Z Post job cleanup.
+sqa	Post Checkout repository	2026-12-02T02:58:59.1746739Z [command]/usr/bin/git version
+sqa	Post Checkout repository	2026-12-02T02:58:59.1776599Z git version 2.56.1
+sqa	Post Checkout repository	2026-12-02T02:58:59.1896962Z Temporarily overriding HOME='/home/runner/work/_temp/e05a078f-1ca5-41d5-8c78-a90a1597c8d9' before making global git config changes
+sqa	Post Checkout repository	2026-12-02T02:58:59.1898225Z Adding repository directory to the temporary git global config as a safe directory
+sqa	Post Checkout repository	2026-12-02T02:58:59.1899233Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA
+sqa	Post Checkout repository	2026-12-02T02:58:59.1900750Z Removing SSH command configuration
+sqa	Post Checkout repository	2026-12-02T02:58:59.1901433Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sqa	Post Checkout repository	2026-12-02T02:58:59.1903356Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sqa	Post Checkout repository	2026-12-02T02:58:59.2756624Z Removing HTTP extra header
+sqa	Post Checkout repository	2026-12-02T02:58:59.2761164Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sqa	Post Checkout repository	2026-12-02T02:58:59.2799907Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sqa	Post Checkout repository	2026-12-02T02:58:59.3052422Z Removing includeIf entries pointing to credentials config files
+sqa	Post Checkout repository	2026-12-02T02:58:59.3058718Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sqa	Post Checkout repository	2026-12-02T02:58:59.3082278Z includeif.gitdir:/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA/.git.path
+sqa	Post Checkout repository	2026-12-02T02:58:59.3083094Z includeif.gitdir:/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA/.git/worktrees/*.path
+sqa	Post Checkout repository	2026-12-02T02:58:59.3083501Z includeif.gitdir:/github/workspace/.git.path
+sqa	Post Checkout repository	2026-12-02T02:58:59.3083833Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+sqa	Post Checkout repository	2026-12-02T02:58:59.3090506Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA/.git.path
+sqa	Post Checkout repository	2026-12-02T02:58:59.3112927Z /home/runner/work/_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Post Checkout repository	2026-12-02T02:58:59.3122583Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA/.git.path /home/runner/work/_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Post Checkout repository	2026-12-02T02:58:59.3159849Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA/.git/worktrees/*.path
+sqa	Post Checkout repository	2026-12-02T02:58:59.3181591Z /home/runner/work/_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Post Checkout repository	2026-12-02T02:58:59.3190191Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/SOLO-FALL2026-SQA/SOLO-FALL2026-SQA/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Post Checkout repository	2026-12-02T02:58:59.3221862Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+sqa	Post Checkout repository	2026-12-02T02:58:59.3243094Z /github/runner_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Post Checkout repository	2026-12-02T02:58:59.3250647Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Post Checkout repository	2026-12-02T02:58:59.3281027Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+sqa	Post Checkout repository	2026-12-02T02:58:59.3300845Z /github/runner_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Post Checkout repository	2026-12-02T02:58:59.3307857Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config
+sqa	Post Checkout repository	2026-12-02T02:58:59.3339052Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sqa	Post Checkout repository	2026-12-02T02:58:59.3610917Z Removing credentials config '/home/runner/work/_temp/git-credentials-8224ceb2-2353-4aae-8a72-24f28fe15844.config'
+sqa	Complete job	﻿2026-12-02T02:58:59.3751237Z Cleaning up orphan processes
+sqa	Complete job	2026-12-02T02:58:59.4074898Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

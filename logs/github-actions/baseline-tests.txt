@@ -1,0 +1,1371 @@
+testHTTPGraphV1 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV1) ... ERROR
+testHTTPGraphV10 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV10) ... ERROR
+testHTTPGraphV11 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV11) ... ERROR
+testHTTPGraphV12 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV12) ... ERROR
+testHTTPGraphV13 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV13) ... ERROR
+testHTTPGraphV14 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV14)
+this one tests if empty lists for a HTTP_DICT is returned. If empty list, then HTTP declared but not used ... ERROR
+testHTTPGraphV15 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV15)
+this one tests if a list with one item for a HTTP_DICT is returned. If list with >= 1 item, then HTTP declared and used ... ERROR
+testHTTPGraphV16 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV16) ... ERROR
+testHTTPGraphV17 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV17)
+this one tests if empty lists for a HTTP_DICT is returned. If empty list, then HTTP declared but not used ... ERROR
+testHTTPGraphV18 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV18) ... ERROR
+testHTTPGraphV2 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV2) ... ERROR
+testHTTPGraphV3 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV3) ... ERROR
+testHTTPGraphV4 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV4) ... ERROR
+testHTTPGraphV5 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV5) ... ERROR
+testHTTPGraphV6 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV6) ... ERROR
+testHTTPGraphV7 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV7) ... ERROR
+testHTTPGraphV8 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV8) ... ERROR
+testHTTPGraphV9 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV9) ... ERROR
+testHelmGraphV1 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV1) ... ERROR
+testHelmGraphV2 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV2) ... ERROR
+testHelmGraphV3 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV3) ... ERROR
+testHelmGraphV4 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV4) ... ERROR
+testHelmGraphV5 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV5) ... ERROR
+testHelmGraphV6 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV6) ... ERROR
+testHelmGraphV7 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV7) ... ERROR
+testHelmGraphV8 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV8) ... ERROR
+testHelmGraphV9 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV9) ... ERROR
+testWithinSecretCount1 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount1) ... ERROR
+testWithinSecretCount2 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount2) ... ERROR
+testWithinSecretCount3 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount3) ... ERROR
+testWithinSecretCount4 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount4) ... ERROR
+testWithinSecretCount5 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount5) ... ERROR
+testWithinSecretCount6 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount6) ... ERROR
+testWithinSecretCount7 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount7) ... ERROR
+testOutputColums (TEST_INTEGRATION.TestSimpleIntegration.testOutputColums) ... ERROR
+testOutputRows (TEST_INTEGRATION.TestSimpleIntegration.testOutputRows) ... ERROR
+testSampleOutput (TEST_INTEGRATION.TestSimpleIntegration.testSampleOutput) ... ERROR
+testMultidoc2SingleDic (TEST_PARSING.TestParseMultidocs.testMultidoc2SingleDic) ... ok
+testMultidocV1 (TEST_PARSING.TestParseMultidocs.testMultidocV1) ... ok
+testMultidocV2 (TEST_PARSING.TestParseMultidocs.testMultidocV2) ... ok
+testK8SYAMLValidity1 (TEST_PARSING.TestParsing.testK8SYAMLValidity1) ... ok
+testK8SYAMLValidity2 (TEST_PARSING.TestParsing.testK8SYAMLValidity2) ... ok
+testK8SYAMLValidity3 (TEST_PARSING.TestParsing.testK8SYAMLValidity3) ... ok
+testK8SYAMLValidity4 (TEST_PARSING.TestParsing.testK8SYAMLValidity4) ... ok
+testK8SYAMLValidity5 (TEST_PARSING.TestParsing.testK8SYAMLValidity5) ... ok
+testK8SYAMLValidity6 (TEST_PARSING.TestParsing.testK8SYAMLValidity6) ... ok
+testK8SYAMLValidity7 (TEST_PARSING.TestParsing.testK8SYAMLValidity7) ... ok
+testK8SYAMLValidity8 (TEST_PARSING.TestParsing.testK8SYAMLValidity8) ... ok
+testK8SYAMLValidity9 (TEST_PARSING.TestParsing.testK8SYAMLValidity9) ... ok
+testKeyCount (TEST_PARSING.TestParsing.testKeyCount) ... ok
+testKeyExtraction (TEST_PARSING.TestParsing.testKeyExtraction) ... ok
+testKeyPath1 (TEST_PARSING.TestParsing.testKeyPath1) ... ok
+testKeyPath2 (TEST_PARSING.TestParsing.testKeyPath2) ... ok
+testKeyPathLength (TEST_PARSING.TestParsing.testKeyPathLength) ... ok
+testValueCount (TEST_PARSING.TestParsing.testValueCount) ... ok
+testValueFromKey1 (TEST_PARSING.TestParsing.testValueFromKey1) ... ok
+testValueFromKey2 (TEST_PARSING.TestParsing.testValueFromKey2) ... ok
+testValueFromKey3 (TEST_PARSING.TestParsing.testValueFromKey3) ... ok
+testValueFromKey4 (TEST_PARSING.TestParsing.testValueFromKey4) ... ok
+testValueFromKey5 (TEST_PARSING.TestParsing.testValueFromKey5) ... ok
+testMissing1 (TEST_SCANNING.TestDefaultNamespace.testMissing1) ... ok
+testMissing2 (TEST_SCANNING.TestDefaultNamespace.testMissing2) ... ok
+testNamespaceAbsence1 (TEST_SCANNING.TestDefaultNamespace.testNamespaceAbsence1) ... ok
+testNamespaceAbsence2 (TEST_SCANNING.TestDefaultNamespace.testNamespaceAbsence2) ... ok
+testNamespaceAbsence3 (TEST_SCANNING.TestDefaultNamespace.testNamespaceAbsence3) ... ok
+testPresent1 (TEST_SCANNING.TestDefaultNamespace.testPresent1) ... ok
+testPresent2 (TEST_SCANNING.TestDefaultNamespace.testPresent2) ... ok
+testPresent3 (TEST_SCANNING.TestDefaultNamespace.testPresent3) ... ok
+testPresent4 (TEST_SCANNING.TestDefaultNamespace.testPresent4) ... ok
+testPresent5 (TEST_SCANNING.TestDefaultNamespace.testPresent5) ... ok
+testPresent6 (TEST_SCANNING.TestDefaultNamespace.testPresent6) ... ok
+testTaintPresence1 (TEST_SCANNING.TestDefaultNamespace.testTaintPresence1) ... ERROR
+testTaintPresence2 (TEST_SCANNING.TestDefaultNamespace.testTaintPresence2) ... ERROR
+testTaintPresence3 (TEST_SCANNING.TestDefaultNamespace.testTaintPresence3) ... ERROR
+testSecret1 (TEST_SCANNING.TestFalsePositives.testSecret1) ... ERROR
+testSecret10 (TEST_SCANNING.TestFalsePositives.testSecret10) ... ERROR
+testSecret11 (TEST_SCANNING.TestFalsePositives.testSecret11) ... ERROR
+testSecret12 (TEST_SCANNING.TestFalsePositives.testSecret12) ... ERROR
+testSecret13 (TEST_SCANNING.TestFalsePositives.testSecret13) ... ERROR
+testSecret14 (TEST_SCANNING.TestFalsePositives.testSecret14) ... ERROR
+testSecret15 (TEST_SCANNING.TestFalsePositives.testSecret15) ... ERROR
+testSecret16 (TEST_SCANNING.TestFalsePositives.testSecret16) ... ERROR
+testSecret17 (TEST_SCANNING.TestFalsePositives.testSecret17) ... ERROR
+testSecret18 (TEST_SCANNING.TestFalsePositives.testSecret18) ... ERROR
+testSecret19 (TEST_SCANNING.TestFalsePositives.testSecret19) ... ERROR
+testSecret2 (TEST_SCANNING.TestFalsePositives.testSecret2) ... ERROR
+testSecret20 (TEST_SCANNING.TestFalsePositives.testSecret20) ... ERROR
+testSecret3 (TEST_SCANNING.TestFalsePositives.testSecret3) ... ERROR
+testSecret4 (TEST_SCANNING.TestFalsePositives.testSecret4) ... ERROR
+testSecret5 (TEST_SCANNING.TestFalsePositives.testSecret5) ... ERROR
+testSecret6 (TEST_SCANNING.TestFalsePositives.testSecret6) ... ERROR
+testSecret7 (TEST_SCANNING.TestFalsePositives.testSecret7) ... ERROR
+testSecret8 (TEST_SCANNING.TestFalsePositives.testSecret8) ... ERROR
+testSecret9 (TEST_SCANNING.TestFalsePositives.testSecret9) ... ERROR
+testAllowPrivilegeAbsence (TEST_SCANNING.TestHostIssues.testAllowPrivilegeAbsence) ... ok
+testAllowPrivilegePresence (TEST_SCANNING.TestHostIssues.testAllowPrivilegePresence) ... ok
+testAnotherDockerSock (TEST_SCANNING.TestHostIssues.testAnotherDockerSock) ... ok
+testCAPSYSAbsence (TEST_SCANNING.TestHostIssues.testCAPSYSAbsence) ... ok
+testCAPSYSMODULE (TEST_SCANNING.TestHostIssues.testCAPSYSMODULE) ... ok
+testCAPSYSPresence (TEST_SCANNING.TestHostIssues.testCAPSYSPresence) ... ok
+testDockerSockAbsence (TEST_SCANNING.TestHostIssues.testDockerSockAbsence) ... ok
+testDockerSockPresence (TEST_SCANNING.TestHostIssues.testDockerSockPresence) ... ok
+testHostAliasAbsence (TEST_SCANNING.TestHostIssues.testHostAliasAbsence) ... ok
+testHostAliasPresence (TEST_SCANNING.TestHostIssues.testHostAliasPresence) ... ok
+testHostNetworkAbsence (TEST_SCANNING.TestHostIssues.testHostNetworkAbsence) ... ok
+testHostNetworkPresenceV1 (TEST_SCANNING.TestHostIssues.testHostNetworkPresenceV1) ... ok
+testHostNetworkPresenceV2 (TEST_SCANNING.TestHostIssues.testHostNetworkPresenceV2) ... ok
+testHostPIDAbsence (TEST_SCANNING.TestHostIssues.testHostPIDAbsence) ... ok
+testHostPIDPresenceV1 (TEST_SCANNING.TestHostIssues.testHostPIDPresenceV1) ... ok
+testHostPIDPresenceV2 (TEST_SCANNING.TestHostIssues.testHostPIDPresenceV2) ... ok
+testAbsent1 (TEST_SCANNING.TestMissingNetPolicy.testAbsent1) ... ok
+testAbsent1 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent1) ... ok
+testAbsent2 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent2) ... ok
+testAbsent3 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent3) ... ok
+testAbsent4 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent4) ... ok
+testAbsent5 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent5) ... ok
+testAbsent6 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent6) ... ok
+testAbsent7 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent7) ... ok
+testAbsent8 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent8) ... ok
+testPresent1 (TEST_SCANNING.TestMissingRollingUpdate.testPresent1) ... ok
+testPresent2 (TEST_SCANNING.TestMissingRollingUpdate.testPresent2) ... ok
+testPresent3 (TEST_SCANNING.TestMissingRollingUpdate.testPresent3) ... ok
+testPresent4 (TEST_SCANNING.TestMissingRollingUpdate.testPresent4) ... ok
+testPresent5 (TEST_SCANNING.TestMissingRollingUpdate.testPresent5) ... ok
+testPresent6 (TEST_SCANNING.TestMissingRollingUpdate.testPresent6) ... ok
+testPresent7 (TEST_SCANNING.TestMissingRollingUpdate.testPresent7) ... ok
+testPresent8 (TEST_SCANNING.TestMissingRollingUpdate.testPresent8) ... ok
+testPresent9 (TEST_SCANNING.TestMissingRollingUpdate.testPresent9) ... ok
+testAbsence1 (TEST_SCANNING.TestMissingSecuContext.testAbsence1) ... ok
+testAbsence2 (TEST_SCANNING.TestMissingSecuContext.testAbsence2) ... ok
+testMissing1 (TEST_SCANNING.TestMissingSecuContext.testMissing1) ... ok
+testMissing2 (TEST_SCANNING.TestMissingSecuContext.testMissing2) ... ok
+testMissingSecuForMultiDoc (TEST_SCANNING.TestMissingSecuContext.testMissingSecuForMultiDoc) ... ok
+testPresent3 (TEST_SCANNING.TestMissingSecuContext.testPresent3) ... ok
+testPresent4 (TEST_SCANNING.TestMissingSecuContext.testPresent4) ... ok
+testPrivilege1 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege1) ... ERROR
+testPrivilege2 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege2) ... ERROR
+testPrivilege3 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege3) ... ERROR
+testPrivilege4 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege4) ... ERROR
+testPrivilege5 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege5) ... ERROR
+testPrivilegeForMultiDoc (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilegeForMultiDoc) ... ERROR
+testAbsent1 (TEST_SCANNING.TestResourceLimits.testAbsent1) ... ERROR
+testAbsent10 (TEST_SCANNING.TestResourceLimits.testAbsent10) ... ok
+testAbsent11 (TEST_SCANNING.TestResourceLimits.testAbsent11) ... ok
+testAbsent12 (TEST_SCANNING.TestResourceLimits.testAbsent12) ... ok
+testAbsent13 (TEST_SCANNING.TestResourceLimits.testAbsent13) ... ok
+testAbsent2 (TEST_SCANNING.TestResourceLimits.testAbsent2) ... ERROR
+testAbsent3 (TEST_SCANNING.TestResourceLimits.testAbsent3) ... ERROR
+testAbsent4 (TEST_SCANNING.TestResourceLimits.testAbsent4) ... ok
+testAbsent5 (TEST_SCANNING.TestResourceLimits.testAbsent5) ... ok
+testAbsent6 (TEST_SCANNING.TestResourceLimits.testAbsent6) ... ok
+testAbsent7 (TEST_SCANNING.TestResourceLimits.testAbsent7) ... ok
+testAbsent8 (TEST_SCANNING.TestResourceLimits.testAbsent8) ... ok
+testAbsent9 (TEST_SCANNING.TestResourceLimits.testAbsent9) ... ok
+testPresent1 (TEST_SCANNING.TestResourceLimits.testPresent1) ... ok
+testSecret1 (TEST_SCANNING.TestScanning.testSecret1) ... ok
+testSecret10 (TEST_SCANNING.TestScanning.testSecret10) ... ok
+testSecret11 (TEST_SCANNING.TestScanning.testSecret11) ... ok
+testSecret12 (TEST_SCANNING.TestScanning.testSecret12) ... ok
+testSecret13 (TEST_SCANNING.TestScanning.testSecret13) ... ERROR
+testSecret14 (TEST_SCANNING.TestScanning.testSecret14) ... ERROR
+testSecret15 (TEST_SCANNING.TestScanning.testSecret15) ... ERROR
+testSecret16 (TEST_SCANNING.TestScanning.testSecret16) ... ERROR
+testSecret2 (TEST_SCANNING.TestScanning.testSecret2) ... ok
+testSecret3 (TEST_SCANNING.TestScanning.testSecret3) ... ok
+testSecret4 (TEST_SCANNING.TestScanning.testSecret4) ... ok
+testSecret5 (TEST_SCANNING.TestScanning.testSecret5) ... ok
+testSecret6 (TEST_SCANNING.TestScanning.testSecret6) ... ok
+testSecret7 (TEST_SCANNING.TestScanning.testSecret7) ... ok
+testSecret8 (TEST_SCANNING.TestScanning.testSecret8) ... ok
+testSecret9 (TEST_SCANNING.TestScanning.testSecret9) ... ok
+testNeutralSecComp1 (TEST_SCANNING.TestSecCompIssues.testNeutralSecComp1) ... ok
+testNeutralSecComp2 (TEST_SCANNING.TestSecCompIssues.testNeutralSecComp2) ... ok
+testNeutralSecComp3 (TEST_SCANNING.TestSecCompIssues.testNeutralSecComp3) ... ok
+testUnconfinedSecComp (TEST_SCANNING.TestSecCompIssues.testUnconfinedSecComp) ... ERROR
+
+======================================================================
+ERROR: testHTTPGraphV1 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 75, in testHTTPGraphV1
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-ocata/configMap-glance-setup.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV10 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV10)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 131, in testHTTPGraphV10
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-pike/configMap-aodh-setup.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV11 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV11)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 137, in testHTTPGraphV11
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/kubernetes-elastic-logging/kibana-deployment.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV12 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV12)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 143, in testHTTPGraphV12
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/kubernetes-gitlab-demo/gitlab/gitlab-deployment.yml'
+
+======================================================================
+ERROR: testHTTPGraphV13 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV13)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 150, in testHTTPGraphV13
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/koris/addons/prometheus/00_operator_prometheusCustomResourceDefinition.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV14 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV14)
+this one tests if empty lists for a HTTP_DICT is returned. If empty list, then HTTP declared but not used
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 159, in testHTTPGraphV14
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/advanced-kubernetes-workshop/lb/glb-configmap-var.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV15 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV15)
+this one tests if a list with one item for a HTTP_DICT is returned. If list with >= 1 item, then HTTP declared and used
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 168, in testHTTPGraphV15
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-ocata/configMap-glance-setup.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV16 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV16)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 174, in testHTTPGraphV16
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/kubernetes-gitlab-demo/gitlab-runner/gitlab-runner-docker-configmap.yml'
+
+======================================================================
+ERROR: testHTTPGraphV17 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV17)
+this one tests if empty lists for a HTTP_DICT is returned. If empty list, then HTTP declared but not used
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 183, in testHTTPGraphV17
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/configuration/grafana/values.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV18 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV18)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 189, in testHTTPGraphV18
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/configuration/grafana/values.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV2 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 82, in testHTTPGraphV2
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-queens/configMap-horizon-setup.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV3 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 88, in testHTTPGraphV3
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-queens/configMap-neutron-server-setup.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV4 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 94, in testHTTPGraphV4
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-pike/configMap-init-container-scripts.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV5 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 100, in testHTTPGraphV5
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-ocata/configMap-init-container-scripts.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV6 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV6)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 106, in testHTTPGraphV6
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-pike/configMap-openstack-openrc.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV7 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV7)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 113, in testHTTPGraphV7
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-ocata/configMap-ceilometer-central-setup.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV8 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV8)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 119, in testHTTPGraphV8
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-queens/configMap-ceilometer-central-setup.yaml'
+
+======================================================================
+ERROR: testHTTPGraphV9 (TEST_GRAPH.TestHTTPGraphs.testHTTPGraphV9)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 125, in testHTTPGraphV9
+    res_dic      = scanner.scanForHTTP(scriptName)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 903, in scanForHTTP
+    if parser.checkIfValidK8SYaml( path2script ) or parser.checkIfValidHelm( path2script ) or True:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/OpenStack-on-Kubernetes/src-queens/configMap-glance-setup.yaml'
+
+======================================================================
+ERROR: testHelmGraphV1 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 18, in testHelmGraphV1
+    _, tupleList, _, _ = scanner.scanSingleManifest(scriptName)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/stackgres/stackgres-k8s/install/helm/stackgres-operator/values.yaml'
+
+======================================================================
+ERROR: testHelmGraphV2 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 24, in testHelmGraphV2
+    _, tupleList, _ , _= scanner.scanSingleManifest(scriptName)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/skampi/charts/skampi/charts/tango-base/values.yaml'
+
+======================================================================
+ERROR: testHelmGraphV3 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 30, in testHelmGraphV3
+    _, tupleList, _ , _= scanner.scanSingleManifest(scriptName)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/skampi/charts/skampi/charts/archiver/values.yaml'
+
+======================================================================
+ERROR: testHelmGraphV4 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 36, in testHelmGraphV4
+    _, _, valid_taint_ls, _ = scanner.scanSingleManifest(scriptName)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/skampi/charts/skampi/charts/archiver/values.yaml'
+
+======================================================================
+ERROR: testHelmGraphV5 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 42, in testHelmGraphV5
+    _, tupList, _, _ = scanner.scanSingleManifest(scriptName)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/skampi/charts/skampi/charts/dsh-lmc-prototype/values.yaml'
+
+======================================================================
+ERROR: testHelmGraphV6 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV6)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 48, in testHelmGraphV6
+    _, _, valid_taint_ls, _ = scanner.scanSingleManifest(scriptName)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/skampi/charts/skampi/charts/dsh-lmc-prototype/values.yaml'
+
+======================================================================
+ERROR: testHelmGraphV7 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV7)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 54, in testHelmGraphV7
+    within_match, _, _, _ = scanner.scanSingleManifest(scriptName)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/skampi/charts/skampi/charts/dsh-lmc-prototype/values.yaml'
+
+======================================================================
+ERROR: testHelmGraphV8 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV8)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 60, in testHelmGraphV8
+    _, _, valid_taint_ls, _ = scanner.scanSingleManifest(scriptName)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/minecraft/values.yaml'
+
+======================================================================
+ERROR: testHelmGraphV9 (TEST_GRAPH.TestSecretGraphs.testHelmGraphV9)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_GRAPH.py", line 66, in testHelmGraphV9
+    within_match, _, _, _ = scanner.scanSingleManifest(scriptName)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/minecraft/values.yaml'
+
+======================================================================
+ERROR: testWithinSecretCount1 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 50, in testWithinSecretCount1
+    content_as_ls = scanner.runScanner( dirName )
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testWithinSecretCount2 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 60, in testWithinSecretCount2
+    content_as_ls = scanner.runScanner( dirName )
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testWithinSecretCount3 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 70, in testWithinSecretCount3
+    content_as_ls = scanner.runScanner( dirName )
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testWithinSecretCount4 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 81, in testWithinSecretCount4
+    content_as_ls = scanner.runScanner( dirName )
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testWithinSecretCount5 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 91, in testWithinSecretCount5
+    content_as_ls = scanner.runScanner( dirName )
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testWithinSecretCount6 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount6)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 101, in testWithinSecretCount6
+    content_as_ls = scanner.runScanner( dirName )
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testWithinSecretCount7 (TEST_INTEGRATION.TestIntegrationCount.testWithinSecretCount7)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 111, in testWithinSecretCount7
+    content_as_ls = scanner.runScanner( dirName )
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testOutputColums (TEST_INTEGRATION.TestSimpleIntegration.testOutputColums)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 19, in testOutputColums
+    content_as_ls = scanner.runScanner( dirName )
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testOutputRows (TEST_INTEGRATION.TestSimpleIntegration.testOutputRows)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 29, in testOutputRows
+    content_as_ls = scanner.runScanner( dirName )
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testSampleOutput (TEST_INTEGRATION.TestSimpleIntegration.testSampleOutput)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_INTEGRATION.py", line 39, in testSampleOutput
+    content_as_ls   = scanner.runScanner( dirName )
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 739, in runScanner
+    return all_content, sarif_json
+                        ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+
+======================================================================
+ERROR: testTaintPresence1 (TEST_SCANNING.TestDefaultNamespace.testTaintPresence1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 404, in testTaintPresence1
+    res_dic = scanner.scanForDefaultNamespace( scriptName )
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 373, in scanForDefaultNamespace
+    if ( parser.checkIfValidK8SYaml( path_scrpt )  ):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/data-image/airflow_image/manifests/services.yml'
+
+======================================================================
+ERROR: testTaintPresence2 (TEST_SCANNING.TestDefaultNamespace.testTaintPresence2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 410, in testTaintPresence2
+    res_dic = scanner.scanForDefaultNamespace( scriptName )
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 373, in scanForDefaultNamespace
+    if ( parser.checkIfValidK8SYaml( path_scrpt )  ):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/data-image/airflow_image/manifests/services.yml'
+
+======================================================================
+ERROR: testTaintPresence3 (TEST_SCANNING.TestDefaultNamespace.testTaintPresence3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 416, in testTaintPresence3
+    res_dic = scanner.scanForDefaultNamespace( scriptName )
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 373, in scanForDefaultNamespace
+    if ( parser.checkIfValidK8SYaml( path_scrpt )  ):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/data-image/airflow_image/manifests/services.yml'
+
+======================================================================
+ERROR: testSecret1 (TEST_SCANNING.TestFalsePositives.testSecret1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 140, in testSecret1
+    within_match_, _, _ , _ = scanner.scanSingleManifest( scriptName )
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/kubecf/deploy/helm/kubecf/values.yaml'
+
+======================================================================
+ERROR: testSecret10 (TEST_SCANNING.TestFalsePositives.testSecret10)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 202, in testSecret10
+    _, _ , taint_map_ls , _ = scanner.scanSingleManifest( scriptName )
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/postgres/values-production.yaml'
+
+======================================================================
+ERROR: testSecret11 (TEST_SCANNING.TestFalsePositives.testSecret11)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 208, in testSecret11
+    dict_as_list = parser.loadMultiYAML( scriptName )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/keycloak/values.yaml'
+
+======================================================================
+ERROR: testSecret12 (TEST_SCANNING.TestFalsePositives.testSecret12)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 216, in testSecret12
+    _, template_matches , _, _  = scanner.scanSingleManifest( scriptName )
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/keycloak/values.yaml'
+
+======================================================================
+ERROR: testSecret13 (TEST_SCANNING.TestFalsePositives.testSecret13)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 222, in testSecret13
+    dict_as_list = parser.loadMultiYAML( scriptName )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/kubecf/deploy/helm/kubecf/values.yaml'
+
+======================================================================
+ERROR: testSecret14 (TEST_SCANNING.TestFalsePositives.testSecret14)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 230, in testSecret14
+    dict_as_list = parser.loadMultiYAML( scriptName )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/k8s-ingress/examples/architectures/multi-controller/varnish-tea.yaml'
+
+======================================================================
+ERROR: testSecret15 (TEST_SCANNING.TestFalsePositives.testSecret15)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 238, in testSecret15
+    dict_as_list = parser.loadMultiYAML( scriptName )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/k8s-ingress/examples/tls/sni/values.yaml'
+
+======================================================================
+ERROR: testSecret16 (TEST_SCANNING.TestFalsePositives.testSecret16)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 246, in testSecret16
+    _, template_matches , _ , _ = scanner.scanSingleManifest( scriptName )
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/k8s-ingress/examples/tls/sni/values.yaml'
+
+======================================================================
+ERROR: testSecret17 (TEST_SCANNING.TestFalsePositives.testSecret17)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 252, in testSecret17
+    dict_as_list = parser.loadMultiYAML( scriptName )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/k8s-ingress/examples/tls/hello/values.yaml'
+
+======================================================================
+ERROR: testSecret18 (TEST_SCANNING.TestFalsePositives.testSecret18)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 260, in testSecret18
+    _, _ , taint_map_lis , _ = scanner.scanSingleManifest( scriptName )
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/k8s-ingress/examples/tls/hello/values.yaml'
+
+======================================================================
+ERROR: testSecret19 (TEST_SCANNING.TestFalsePositives.testSecret19)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 266, in testSecret19
+    _, templ_matches , _ , _ = scanner.scanSingleManifest( scriptName )
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/k8s-ingress/examples/tls/hello/values.yaml'
+
+======================================================================
+ERROR: testSecret2 (TEST_SCANNING.TestFalsePositives.testSecret2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 146, in testSecret2
+    _, templ_match , _ , _ = scanner.scanSingleManifest( scriptName )
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/kubecf/deploy/helm/kubecf/values.yaml'
+
+======================================================================
+ERROR: testSecret20 (TEST_SCANNING.TestFalsePositives.testSecret20)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 272, in testSecret20
+    within_match_ , _ , _, _  = scanner.scanSingleManifest( scriptName )
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/k8s-ingress/examples/tls/hello/values.yaml'
+
+======================================================================
+ERROR: testSecret3 (TEST_SCANNING.TestFalsePositives.testSecret3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 152, in testSecret3
+    dict_as_list = parser.loadMultiYAML( scriptName )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/nextcloud/values.yaml'
+
+======================================================================
+ERROR: testSecret4 (TEST_SCANNING.TestFalsePositives.testSecret4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 160, in testSecret4
+    _, templ_match , _ , _ = scanner.scanSingleManifest( scriptName )
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/nextcloud/values.yaml'
+
+======================================================================
+ERROR: testSecret5 (TEST_SCANNING.TestFalsePositives.testSecret5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 166, in testSecret5
+    dict_as_list = parser.loadMultiYAML( scriptName )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/postgres/values.yaml'
+
+======================================================================
+ERROR: testSecret6 (TEST_SCANNING.TestFalsePositives.testSecret6)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 174, in testSecret6
+    _, _ , taint_map_ls , _ = scanner.scanSingleManifest( scriptName )
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/postgres/values.yaml'
+
+======================================================================
+ERROR: testSecret7 (TEST_SCANNING.TestFalsePositives.testSecret7)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 180, in testSecret7
+    dict_as_list = parser.loadMultiYAML( scriptName )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/skampi/partial-deployments/tango-db-standalone/values.yaml'
+
+======================================================================
+ERROR: testSecret8 (TEST_SCANNING.TestFalsePositives.testSecret8)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 188, in testSecret8
+    _, templ_matches , _ , _ = scanner.scanSingleManifest( scriptName )
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 247, in scanSingleManifest
+    checkVal = parser.checkIfValidK8SYaml( path_to_script )
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/skampi/partial-deployments/tango-db-standalone/values.yaml'
+
+======================================================================
+ERROR: testSecret9 (TEST_SCANNING.TestFalsePositives.testSecret9)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 194, in testSecret9
+    dict_as_list = parser.loadMultiYAML( scriptName )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/justin@kubernetes/src/services/postgres/values-production.yaml'
+
+======================================================================
+ERROR: testPrivilege1 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 281, in testPrivilege1
+    _, _, _, privi_dict = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testPrivilege2 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 287, in testPrivilege2
+    _, _, _, privi_dict = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testPrivilege3 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 293, in testPrivilege3
+    _, _, _, privi_dict = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testPrivilege4 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 299, in testPrivilege4
+    _, _, _, privi_dict = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testPrivilege5 (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilege5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 305, in testPrivilege5
+    _, _, _, privi_dict = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testPrivilegeForMultiDoc (TEST_SCANNING.TestOverPrivilegedContainers.testPrivilegeForMultiDoc)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 311, in testPrivilegeForMultiDoc
+    _, _, _, privi_dict = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testAbsent1 (TEST_SCANNING.TestResourceLimits.testAbsent1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 456, in testAbsent1
+    res_dic = scanner.scanForResourceLimits( scriptName )
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 423, in scanForResourceLimits
+    if ( parser.checkIfValidK8SYaml( path_scrpt )  ):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/data-image/airflow_image/manifests/deployment.yaml'
+
+======================================================================
+ERROR: testAbsent2 (TEST_SCANNING.TestResourceLimits.testAbsent2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 462, in testAbsent2
+    res_dic = scanner.scanForResourceLimits( scriptName )
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 423, in scanForResourceLimits
+    if ( parser.checkIfValidK8SYaml( path_scrpt )  ):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/kubernetes/configurations/deployment.yml'
+
+======================================================================
+ERROR: testAbsent3 (TEST_SCANNING.TestResourceLimits.testAbsent3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 468, in testAbsent3
+    res_dic = scanner.scanForResourceLimits( scriptName )
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 423, in scanForResourceLimits
+    if ( parser.checkIfValidK8SYaml( path_scrpt )  ):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 95, in checkIfValidK8SYaml
+    dict_as_list = loadMultiYAML( path2yaml )
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 162, in loadMultiYAML
+    with open(script_, constants.FILE_READ_FLAG  ) as yml_content :
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/arahman/K8S_REPOS/GITLAB_REPOS/obtao@kubernetes/kubernetes/app/nginx-deployment.yaml'
+
+======================================================================
+ERROR: testSecret13 (TEST_SCANNING.TestScanning.testSecret13)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 113, in testSecret13
+    within, _, _, _  = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testSecret14 (TEST_SCANNING.TestScanning.testSecret14)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 119, in testSecret14
+    within, _, _, _  = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testSecret15 (TEST_SCANNING.TestScanning.testSecret15)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 125, in testSecret15
+    within, _, _, _  = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testSecret16 (TEST_SCANNING.TestScanning.testSecret16)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 131, in testSecret16
+    within, _, _, _  = scanner.scanSingleManifest( scriptName )
+    ^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+======================================================================
+ERROR: testUnconfinedSecComp (TEST_SCANNING.TestSecCompIssues.testUnconfinedSecComp)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/TEST_SCANNING.py", line 747, in testUnconfinedSecComp
+    res_dic      = scanner.scanForUnconfinedSeccomp( scriptName )
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/scanner.py", line 998, in scanForUnconfinedSeccomp
+    line_number = parser.show_line_for_paths(path_script,constants.UNCONFIED_KW)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/holly.castor/COMP5710/SOLO-FALL2026-SQA/parser.py", line 323, in show_line_for_paths
+    print("This is the mapping for the Key",key,"--->",key_jsonpath_mapping[key])
+                                                      ~~~~~~~~~~~~~~~~~~~~^^^^^
+KeyError: 'Unconfined'
+
+----------------------------------------------------------------------
+Ran 175 tests in 2.293s
+
+FAILED (errors=74)
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key allowPrivilegeEscalation ---> .spec.containers[0].securityContext.allowPrivilegeEscalation
+This is the mapping for the Key mountPath ---> .spec.template.spec.containers[0].volumeMounts[1].mountPath
+This is the mapping for the Key add ---> .spec.template.spec.containers[0].securityContext.capabilities.add
+This is the mapping for the Key add ---> .spec.template.spec.containers[0].securityContext.capabilities.add
+This is the mapping for the Key mountPath ---> .spec.template.spec.containers[0].volumeMounts[4].mountPath
+This is the mapping for the Key hostAliases ---> .spec.template.spec.hostAliases
+This is the mapping for the Key hostNetwork ---> .spec.template.spec.hostNetwork
+This is the mapping for the Key hostNetwork ---> .spec.template.spec.hostNetwork
+This is the mapping for the Key hostPID ---> .spec.hostPID
+This is the mapping for the Key hostPID ---> .spec.template.spec.hostPID
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec
+This is the mapping for the Key postgresql-user ---> .data.postgresql-user
+9
+This is the mapping for the Key postgresql-password ---> .data.postgresql-password
+17
+This is the mapping for the Key rabbitmq-user ---> .data.rabbitmq-user
+24
+This is the mapping for the Key rabbitmq-password ---> .data.rabbitmq-password
+32
+This is the mapping for the Key postgresql-user ---> .data.postgresql-user
+9
+This is the mapping for the Key postgresql-password ---> .data.postgresql-password
+17
+This is the mapping for the Key rabbitmq-user ---> .data.rabbitmq-user
+24
+This is the mapping for the Key rabbitmq-password ---> .data.rabbitmq-password
+32
+This is the mapping for the Key postgresql-user ---> .data.postgresql-user
+9
+This is the mapping for the Key postgresql-password ---> .data.postgresql-password
+17
+This is the mapping for the Key rabbitmq-user ---> .data.rabbitmq-user
+24
+This is the mapping for the Key rabbitmq-password ---> .data.rabbitmq-password
+32
+This is the mapping for the Key postgresql-user ---> .data.postgresql-user
+9
+This is the mapping for the Key postgresql-password ---> .data.postgresql-password
+17
+This is the mapping for the Key rabbitmq-user ---> .data.rabbitmq-user
+24
+This is the mapping for the Key rabbitmq-password ---> .data.rabbitmq-password
+32

@@ -1,0 +1,134 @@
+testMultidoc2SingleDic (TEST_PARSING.TestParseMultidocs.testMultidoc2SingleDic) ... ok
+testMultidocV1 (TEST_PARSING.TestParseMultidocs.testMultidocV1) ... ok
+testMultidocV2 (TEST_PARSING.TestParseMultidocs.testMultidocV2) ... ok
+testK8SYAMLValidity1 (TEST_PARSING.TestParsing.testK8SYAMLValidity1) ... ok
+testK8SYAMLValidity2 (TEST_PARSING.TestParsing.testK8SYAMLValidity2) ... ok
+testK8SYAMLValidity3 (TEST_PARSING.TestParsing.testK8SYAMLValidity3) ... ok
+testK8SYAMLValidity4 (TEST_PARSING.TestParsing.testK8SYAMLValidity4) ... ok
+testK8SYAMLValidity5 (TEST_PARSING.TestParsing.testK8SYAMLValidity5) ... ok
+testK8SYAMLValidity6 (TEST_PARSING.TestParsing.testK8SYAMLValidity6) ... ok
+testK8SYAMLValidity7 (TEST_PARSING.TestParsing.testK8SYAMLValidity7) ... ok
+testK8SYAMLValidity8 (TEST_PARSING.TestParsing.testK8SYAMLValidity8) ... ok
+testK8SYAMLValidity9 (TEST_PARSING.TestParsing.testK8SYAMLValidity9) ... ok
+testKeyCount (TEST_PARSING.TestParsing.testKeyCount) ... ok
+testKeyExtraction (TEST_PARSING.TestParsing.testKeyExtraction) ... ok
+testKeyPath1 (TEST_PARSING.TestParsing.testKeyPath1) ... ok
+testKeyPath2 (TEST_PARSING.TestParsing.testKeyPath2) ... ok
+testKeyPathLength (TEST_PARSING.TestParsing.testKeyPathLength) ... ok
+testValueCount (TEST_PARSING.TestParsing.testValueCount) ... ok
+testValueFromKey1 (TEST_PARSING.TestParsing.testValueFromKey1) ... ok
+testValueFromKey2 (TEST_PARSING.TestParsing.testValueFromKey2) ... ok
+testValueFromKey3 (TEST_PARSING.TestParsing.testValueFromKey3) ... ok
+testValueFromKey4 (TEST_PARSING.TestParsing.testValueFromKey4) ... ok
+testValueFromKey5 (TEST_PARSING.TestParsing.testValueFromKey5) ... ok
+testMissing1 (TEST_SCANNING.TestDefaultNamespace.testMissing1) ... ok
+testMissing2 (TEST_SCANNING.TestDefaultNamespace.testMissing2) ... ok
+testNamespaceAbsence1 (TEST_SCANNING.TestDefaultNamespace.testNamespaceAbsence1) ... ok
+testNamespaceAbsence2 (TEST_SCANNING.TestDefaultNamespace.testNamespaceAbsence2) ... ok
+testNamespaceAbsence3 (TEST_SCANNING.TestDefaultNamespace.testNamespaceAbsence3) ... ok
+testPresent1 (TEST_SCANNING.TestDefaultNamespace.testPresent1) ... ok
+testPresent2 (TEST_SCANNING.TestDefaultNamespace.testPresent2) ... ok
+testPresent3 (TEST_SCANNING.TestDefaultNamespace.testPresent3) ... ok
+testPresent4 (TEST_SCANNING.TestDefaultNamespace.testPresent4) ... ok
+testPresent5 (TEST_SCANNING.TestDefaultNamespace.testPresent5) ... ok
+testPresent6 (TEST_SCANNING.TestDefaultNamespace.testPresent6) ... ok
+testAllowPrivilegeAbsence (TEST_SCANNING.TestHostIssues.testAllowPrivilegeAbsence) ... ok
+testAllowPrivilegePresence (TEST_SCANNING.TestHostIssues.testAllowPrivilegePresence) ... ok
+testAnotherDockerSock (TEST_SCANNING.TestHostIssues.testAnotherDockerSock) ... ok
+testCAPSYSAbsence (TEST_SCANNING.TestHostIssues.testCAPSYSAbsence) ... ok
+testCAPSYSMODULE (TEST_SCANNING.TestHostIssues.testCAPSYSMODULE) ... ok
+testCAPSYSPresence (TEST_SCANNING.TestHostIssues.testCAPSYSPresence) ... ok
+testDockerSockAbsence (TEST_SCANNING.TestHostIssues.testDockerSockAbsence) ... ok
+testDockerSockPresence (TEST_SCANNING.TestHostIssues.testDockerSockPresence) ... ok
+testHostAliasAbsence (TEST_SCANNING.TestHostIssues.testHostAliasAbsence) ... ok
+testHostAliasPresence (TEST_SCANNING.TestHostIssues.testHostAliasPresence) ... ok
+testHostNetworkAbsence (TEST_SCANNING.TestHostIssues.testHostNetworkAbsence) ... ok
+testHostNetworkPresenceV1 (TEST_SCANNING.TestHostIssues.testHostNetworkPresenceV1) ... ok
+testHostNetworkPresenceV2 (TEST_SCANNING.TestHostIssues.testHostNetworkPresenceV2) ... ok
+testHostPIDAbsence (TEST_SCANNING.TestHostIssues.testHostPIDAbsence) ... ok
+testHostPIDPresenceV1 (TEST_SCANNING.TestHostIssues.testHostPIDPresenceV1) ... ok
+testHostPIDPresenceV2 (TEST_SCANNING.TestHostIssues.testHostPIDPresenceV2) ... ok
+testAbsent1 (TEST_SCANNING.TestMissingNetPolicy.testAbsent1) ... ok
+testAbsent1 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent1) ... ok
+testAbsent2 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent2) ... ok
+testAbsent3 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent3) ... ok
+testAbsent4 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent4) ... ok
+testAbsent5 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent5) ... ok
+testAbsent6 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent6) ... ok
+testAbsent7 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent7) ... ok
+testAbsent8 (TEST_SCANNING.TestMissingRollingUpdate.testAbsent8) ... ok
+testPresent1 (TEST_SCANNING.TestMissingRollingUpdate.testPresent1) ... ok
+testPresent2 (TEST_SCANNING.TestMissingRollingUpdate.testPresent2) ... ok
+testPresent3 (TEST_SCANNING.TestMissingRollingUpdate.testPresent3) ... ok
+testPresent4 (TEST_SCANNING.TestMissingRollingUpdate.testPresent4) ... ok
+testPresent5 (TEST_SCANNING.TestMissingRollingUpdate.testPresent5) ... ok
+testPresent6 (TEST_SCANNING.TestMissingRollingUpdate.testPresent6) ... ok
+testPresent7 (TEST_SCANNING.TestMissingRollingUpdate.testPresent7) ... ok
+testPresent8 (TEST_SCANNING.TestMissingRollingUpdate.testPresent8) ... ok
+testPresent9 (TEST_SCANNING.TestMissingRollingUpdate.testPresent9) ... ok
+testAbsence1 (TEST_SCANNING.TestMissingSecuContext.testAbsence1) ... ok
+testAbsence2 (TEST_SCANNING.TestMissingSecuContext.testAbsence2) ... ok
+testMissing1 (TEST_SCANNING.TestMissingSecuContext.testMissing1) ... ok
+testMissing2 (TEST_SCANNING.TestMissingSecuContext.testMissing2) ... ok
+testMissingSecuForMultiDoc (TEST_SCANNING.TestMissingSecuContext.testMissingSecuForMultiDoc) ... ok
+testPresent3 (TEST_SCANNING.TestMissingSecuContext.testPresent3) ... ok
+testPresent4 (TEST_SCANNING.TestMissingSecuContext.testPresent4) ... ok
+testAbsent10 (TEST_SCANNING.TestResourceLimits.testAbsent10) ... ok
+testAbsent11 (TEST_SCANNING.TestResourceLimits.testAbsent11) ... ok
+testAbsent12 (TEST_SCANNING.TestResourceLimits.testAbsent12) ... ok
+testAbsent13 (TEST_SCANNING.TestResourceLimits.testAbsent13) ... ok
+testAbsent4 (TEST_SCANNING.TestResourceLimits.testAbsent4) ... ok
+testAbsent5 (TEST_SCANNING.TestResourceLimits.testAbsent5) ... ok
+testAbsent6 (TEST_SCANNING.TestResourceLimits.testAbsent6) ... ok
+testAbsent7 (TEST_SCANNING.TestResourceLimits.testAbsent7) ... ok
+testAbsent8 (TEST_SCANNING.TestResourceLimits.testAbsent8) ... ok
+testAbsent9 (TEST_SCANNING.TestResourceLimits.testAbsent9) ... ok
+testPresent1 (TEST_SCANNING.TestResourceLimits.testPresent1) ... ok
+testSecret1 (TEST_SCANNING.TestScanning.testSecret1) ... ok
+testSecret10 (TEST_SCANNING.TestScanning.testSecret10) ... ok
+testSecret11 (TEST_SCANNING.TestScanning.testSecret11) ... ok
+testSecret12 (TEST_SCANNING.TestScanning.testSecret12) ... ok
+testSecret2 (TEST_SCANNING.TestScanning.testSecret2) ... ok
+testSecret3 (TEST_SCANNING.TestScanning.testSecret3) ... ok
+testSecret4 (TEST_SCANNING.TestScanning.testSecret4) ... ok
+testSecret5 (TEST_SCANNING.TestScanning.testSecret5) ... ok
+testSecret6 (TEST_SCANNING.TestScanning.testSecret6) ... ok
+testSecret7 (TEST_SCANNING.TestScanning.testSecret7) ... ok
+testSecret8 (TEST_SCANNING.TestScanning.testSecret8) ... ok
+testSecret9 (TEST_SCANNING.TestScanning.testSecret9) ... ok
+testNeutralSecComp1 (TEST_SCANNING.TestSecCompIssues.testNeutralSecComp1) ... ok
+testNeutralSecComp2 (TEST_SCANNING.TestSecCompIssues.testNeutralSecComp2) ... ok
+testNeutralSecComp3 (TEST_SCANNING.TestSecCompIssues.testNeutralSecComp3) ... ok
+
+----------------------------------------------------------------------
+Ran 101 tests in 3.037s
+
+OK
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key namespace ---> .metadata.namespace
+This is the mapping for the Key allowPrivilegeEscalation ---> .spec.containers[0].securityContext.allowPrivilegeEscalation
+This is the mapping for the Key mountPath ---> .spec.template.spec.containers[0].volumeMounts[1].mountPath
+This is the mapping for the Key add ---> .spec.template.spec.containers[0].securityContext.capabilities.add
+This is the mapping for the Key add ---> .spec.template.spec.containers[0].securityContext.capabilities.add
+This is the mapping for the Key mountPath ---> .spec.template.spec.containers[0].volumeMounts[4].mountPath
+This is the mapping for the Key hostAliases ---> .spec.template.spec.hostAliases
+This is the mapping for the Key hostNetwork ---> .spec.template.spec.hostNetwork
+This is the mapping for the Key hostNetwork ---> .spec.template.spec.hostNetwork
+This is the mapping for the Key hostPID ---> .spec.hostPID
+This is the mapping for the Key hostPID ---> .spec.template.spec.hostPID
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec.template.spec
+This is the mapping for the Key spec ---> .spec
