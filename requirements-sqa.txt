@@ -1,0 +1,6 @@
+numpy==1.26.4
+pandas==2.2.3
+ruamel.yaml==0.17.40
+sarif-om==1.0.4
+jschema-to-python==1.2.3
+typer==0.15.4

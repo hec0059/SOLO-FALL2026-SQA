@@ -1,0 +1,68 @@
+SLI-KUBE AUTOMATED FUZZ TESTING
+Random seed: 5710
+
+METHOD: scanner.isValidUserName
+Inputs tested: 113
+Completed without exceptions: 113
+Exceptions: 0
+
+METHOD: scanner.isValidPasswordName
+Inputs tested: 113
+Completed without exceptions: 113
+Exceptions: 0
+
+METHOD: scanner.isValidKey
+Inputs tested: 113
+Completed without exceptions: 113
+Exceptions: 0
+
+METHOD: scanner.checkIfValidSecret
+Inputs tested: 113
+Completed without exceptions: 113
+Exceptions: 0
+
+METHOD: scanner.checkIfValidKeyValue
+Inputs tested: 113
+Completed without exceptions: 113
+Exceptions: 0
+
+METHOD: scanner.scanUserName
+Inputs tested: 103
+Completed without exceptions: 103
+Exceptions: 0
+
+METHOD: scanner.scanPasswords
+Inputs tested: 103
+Completed without exceptions: 103
+Exceptions: 0
+
+METHOD: scanner.scanKeys
+Inputs tested: 103
+Completed without exceptions: 103
+Exceptions: 0
+
+METHOD: parser.getSingleDict4MultiDocs
+Inputs tested: 105
+Completed without exceptions: 103
+Exceptions: 2
+  IndexError: list index out of range
+  Occurrences: 1
+  Reproducing input: ([[]],)
+  TypeError: unsupported operand type(s) for +: 'int' and 'str'
+  Occurrences: 1
+  Reproducing input: ([{1: 'a'}, {1: 'b'}],)
+
+METHOD: scanner.runScanner
+Inputs tested: 100
+Completed without exceptions: 0
+Exceptions: 100
+  UnboundLocalError: cannot access local variable 'sarif_json' where it is not associated with a value
+  Occurrences: 100
+  Reproducing input: ('/var/folders/s5/cchgwfh11y79vvlqq_ln85ym0000gp/T/tmpe_24gmqo/case_0',)
+
+========== FUZZING SUMMARY ==========
+Methods fuzzed: 10
+Total inputs tested: 1079
+Completed without exceptions: 977
+Total exceptions: 102
+Fuzz testing completed.

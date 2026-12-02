@@ -1,0 +1,70 @@
+name: Software Quality Assurance CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sqa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-sqa.txt
+
+      - name: Install yq
+        run: |
+          curl -fsSL https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64 -o /tmp/yq
+          sudo install -m 755 /tmp/yq /usr/local/bin/yq
+          yq --version
+
+      - name: Verify Python modules
+        run: |
+          mkdir -p logs
+          python -m py_compile parser.py scanner.py graphtaint.py main.py fuzz.py forensics.py
+          python -c "import parser, scanner, graphtaint, main"
+
+      - name: Run regression tests
+        run: |
+          set -o pipefail
+          xargs python -m unittest -v < ci-tests.txt 2>&1 | tee logs/ci-tests.txt
+
+      - name: Run automated fuzzing
+        run: |
+          set -o pipefail
+          python -u fuzz.py 2>&1 | tee logs/ci-fuzz-results.txt
+          grep -Fx 'Methods fuzzed: 10' logs/ci-fuzz-results.txt
+          grep -Fx 'Total inputs tested: 1079' logs/ci-fuzz-results.txt
+          grep -Fx 'Total exceptions: 102' logs/ci-fuzz-results.txt
+          grep -Fx 'Fuzz testing completed.' logs/ci-fuzz-results.txt
+
+      - name: Verify forensic logging
+        run: |
+          grep -oE 'method=[A-Za-z0-9_]+' logs/forensics-results.txt | sort -u
+          count=$(grep -oE 'method=[A-Za-z0-9_]+' logs/forensics-results.txt | sort -u | wc -l)
+          test "$count" -eq 10
+          grep -q 'status=SUCCESS' logs/forensics-results.txt
+          grep -q 'status=FAILURE' logs/forensics-results.txt
+          echo "All 10 methods generated forensic logs."
+
+      - name: Upload SQA execution logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sqa-execution-logs
+          path: logs/*.txt
